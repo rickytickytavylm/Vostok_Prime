@@ -670,6 +670,30 @@ updateProductTabsIndicator();
 renderProducts();
 initStoreMap();
 initReveal();
+initAwards();
+
+function initAwards() {
+  const dialog = document.querySelector("[data-award-dialog]");
+  if (!dialog) return;
+  const img = dialog.querySelector(".award-dialog__img");
+  const title = dialog.querySelector("[data-award-title]");
+  const note = dialog.querySelector("[data-award-note]");
+
+  document.querySelectorAll("[data-award]").forEach((button) => {
+    button.addEventListener("click", () => {
+      img.src = button.dataset.award;
+      img.alt = button.dataset.awardAlt || "";
+      title.textContent = button.dataset.awardTitle || "";
+      note.textContent = button.dataset.awardNote || "";
+      dialog.showModal();
+    });
+  });
+
+  dialog.querySelector("[data-award-close]").addEventListener("click", () => dialog.close());
+  dialog.addEventListener("click", (event) => {
+    if (event.target === dialog) dialog.close();
+  });
+}
 
 function initReveal() {
   const selector = [
@@ -686,6 +710,9 @@ function initReveal() {
     ".factory-stat-item",
     ".factory-link",
     ".advantage-card",
+    ".awards__lead",
+    ".award-trophy",
+    ".award-doc",
     ".purchase-order__item",
     ".footer__top",
     ".footer__col",
