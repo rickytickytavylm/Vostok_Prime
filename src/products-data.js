@@ -580,7 +580,7 @@ window.PRODUCTS_DATA = {
           }
         ],
         "hasWhole": true,
-        "hasCut": false
+        "hasCut": true
       },
       {
         "title": "Рафаэлло",
@@ -593,7 +593,7 @@ window.PRODUCTS_DATA = {
           }
         ],
         "hasWhole": true,
-        "hasCut": false
+        "hasCut": true
       },
       {
         "title": "Нежность",
@@ -606,7 +606,7 @@ window.PRODUCTS_DATA = {
           }
         ],
         "hasWhole": true,
-        "hasCut": false
+        "hasCut": true
       },
       {
         "title": "Флирт",
@@ -619,7 +619,7 @@ window.PRODUCTS_DATA = {
           }
         ],
         "hasWhole": true,
-        "hasCut": false
+        "hasCut": true
       },
       {
         "title": "Цветы",
@@ -632,7 +632,7 @@ window.PRODUCTS_DATA = {
           }
         ],
         "hasWhole": true,
-        "hasCut": false
+        "hasCut": true
       },
       {
         "title": "Малибу",
