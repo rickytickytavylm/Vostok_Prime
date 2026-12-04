@@ -188,7 +188,7 @@ window.PRODUCTS_DATA = {
           }
         ],
         "hasWhole": true,
-        "hasCut": false
+        "hasCut": true
       },
       {
         "title": "Элитный",
@@ -1048,6 +1048,32 @@ window.PRODUCTS_DATA = {
           {
             "label": "0,45 кг",
             "price": "570 ₽"
+          }
+        ],
+        "hasWhole": true,
+        "hasCut": false
+      },
+      {
+        "title": "Шанхай",
+        "slug": "shanhay",
+        "description": "Слои шоколадного бисквита на сметане и сгущённом молоке в сочетании со взбитыми сливками с апельсиновым джемом.",
+        "weights": [
+          {
+            "label": "0,8 кг",
+            "price": "1 075 ₽"
+          }
+        ],
+        "hasWhole": true,
+        "hasCut": false
+      },
+      {
+        "title": "Маэстро",
+        "slug": "maestro",
+        "description": "Бисквит на сметане.",
+        "weights": [
+          {
+            "label": "1 кг",
+            "price": "1 935 ₽"
           }
         ],
         "hasWhole": true,

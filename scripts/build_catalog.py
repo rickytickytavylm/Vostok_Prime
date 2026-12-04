@@ -67,7 +67,7 @@ NEW_CAKES2_MAP: dict[str, tuple[str, str]] = {
     "рафаэлло_общий.jpg": ("rafaello", "whole"),
     "кармен_общий.jpg": ("karmen", "whole"),
     "нежность_общий.jpg": ("nezhnost", "whole"),
-    "цветы_общий.jpg": ("tsvety", "whole"),
+    "цветы_новый.jpg": ("tsvety", "whole"),
     "север_разрез.jpg": ("sever", "cut"),
     "рафаэлло_разрез.png": ("rafaello", "cut"),
     "нежность_разрез.png": ("nezhnost", "cut"),
@@ -87,6 +87,9 @@ NEW_CAKES2_MAP: dict[str, tuple[str, str]] = {
     "росинка_общий.png": ("rosinka", "whole"),
     "молочная_девочка_общий.png": ("molochnaya-devochka", "whole"),
     "молочная_девочка_разрез.jpg": ("molochnaya-devochka", "cut"),
+    "маэстро_общий.png": ("maestro", "whole"),
+    "шанхай_общий.jpg": ("shanhay", "whole"),
+    "гурмэ_разрез.jpg": ("gurme", "cut"),
 }
 
 # --- разделы на сайте (мамина структура) ---
@@ -184,8 +187,11 @@ CAKE_META: dict[str, dict] = {
     "zemlenichnyy-desert": {"title": "Земляничный десерт", "section": "homemade", "biscuit": "a", "desc_source": "mom",
         "description": "Белый бисквит на сметане и сгущённом молоке в сочетании со взбитыми сливками с земляничным вкусом."},
     "shanhay": {"title": "Шанхай", "section": "homemade", "biscuit": "a", "desc_source": "mom",
-        "description": "Слои шоколадного бисквита на сметане и сгущённом молоке в сочетании со взбитыми сливками с апельсиновым джемом.",
-        "note": "Новое оформление, фото на следующей неделе."},
+        "description": "Слои шоколадного бисквита на сметане и сгущённом молоке в сочетании со взбитыми сливками с апельсиновым джемом."},
+    "maestro": {"title": "Маэстро", "section": "homemade", "biscuit": "b", "desc_source": "pending",
+        "description": "Бисквит на сметане.",
+        "weights": [{"label": "1 кг", "price": "1 935 ₽"}],
+        "note": "Ждём полное описание от мамы."},
     "tiramisu": {"title": "Тирамису", "section": "homemade", "biscuit": "a", "desc_source": "mom",
         "description": "Слои белого бисквита на сметане и сгущённом молоке прослоены взбитыми сливками со вкусом кофе."},
     "praga": {"title": "Прага", "section": "homemade", "biscuit": "a", "desc_source": "pending",
