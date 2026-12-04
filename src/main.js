@@ -673,38 +673,12 @@ initReveal();
 initAwards();
 
 function initAwards() {
-  const dialog = document.querySelector("[data-award-dialog]");
-  if (!dialog) return;
-  const img = dialog.querySelector(".award-dialog__img");
-  const title = dialog.querySelector("[data-award-title]");
-  const note = dialog.querySelector("[data-award-note]");
-
-  document.querySelectorAll("[data-award]").forEach((button) => {
-    button.addEventListener("click", () => {
-      img.src = button.dataset.award;
-      img.alt = button.dataset.awardAlt || "";
-      title.textContent = button.dataset.awardTitle || "";
-      note.textContent = button.dataset.awardNote || "";
-      dialog.showModal();
-    });
-  });
-
-  dialog.querySelector("[data-award-close]").addEventListener("click", () => dialog.close());
-  dialog.addEventListener("click", (event) => {
-    if (event.target === dialog) dialog.close();
-  });
   bindAwardStrip(document.querySelector("[data-awards-track]"));
 }
 
 function bindAwardStrip(track) {
   if (!track || track.dataset.stripBound) return;
   track.dataset.stripBound = "1";
-
-  track.addEventListener("click", (event) => {
-    if (!track.dataset.suppressClick) return;
-    event.preventDefault();
-    event.stopPropagation();
-  }, true);
 
   track.addEventListener("wheel", (event) => {
     const max = track.scrollWidth - track.clientWidth;
@@ -720,14 +694,8 @@ function bindAwardStrip(track) {
   let drag = null;
   const endDrag = (event) => {
     if (!drag || drag.id !== event.pointerId) return;
-    const moved = drag.moved;
     drag = null;
     track.classList.remove("is-dragging");
-    if (!moved) return;
-    track.dataset.suppressClick = "1";
-    window.setTimeout(() => {
-      delete track.dataset.suppressClick;
-    }, 50);
   };
 
   track.addEventListener("pointerdown", (event) => {

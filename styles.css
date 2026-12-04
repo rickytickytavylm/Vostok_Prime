@@ -3630,7 +3630,6 @@ body.is-chat-view .footer { display: none !important; }
   color: inherit;
   font: inherit;
   text-align: left;
-  cursor: pointer;
   overflow: hidden;
   scroll-snap-align: start;
   -webkit-tap-highlight-color: transparent;
@@ -3710,88 +3709,6 @@ body.is-chat-view .footer { display: none !important; }
   .awards__track {
     cursor: grab;
   }
-}
-
-.award-dialog {
-  width: min(880px, calc(100vw - 32px));
-  max-height: calc(100dvh - 32px);
-  margin: auto;
-  padding: 18px 18px 22px;
-  border: 0;
-  border-radius: 20px;
-  background: #f7f4f0;
-  color: #1b1b1b;
-  overflow: auto;
-}
-
-.award-dialog::backdrop {
-  background: rgba(24, 16, 12, 0.72);
-}
-
-.award-dialog__close {
-  position: sticky;
-  top: 0;
-  z-index: 1;
-  float: right;
-  width: 40px;
-  height: 40px;
-  margin: 0 0 8px 8px;
-  border: 0;
-  border-radius: 50%;
-  background: #fff;
-  cursor: pointer;
-}
-
-.award-dialog__close::before,
-.award-dialog__close::after {
-  content: "";
-  position: absolute;
-  top: 19px;
-  left: 11px;
-  width: 18px;
-  height: 1.5px;
-  background: #1b1b1b;
-}
-
-.award-dialog__close::before {
-  transform: rotate(45deg);
-}
-
-.award-dialog__close::after {
-  transform: rotate(-45deg);
-}
-
-.award-dialog__figure {
-  margin: 0;
-  clear: both;
-}
-
-.award-dialog__img {
-  display: block;
-  width: auto;
-  max-width: 100%;
-  max-height: min(72dvh, 860px);
-  margin: 0 auto;
-  background: #fff;
-}
-
-.award-dialog__caption {
-  margin-top: 16px;
-  padding: 0 8px;
-}
-
-.award-dialog__title {
-  font-family: var(--font-display);
-  font-size: 24px;
-  font-weight: 600;
-  line-height: 1.25;
-}
-
-.award-dialog__note {
-  margin-top: 6px;
-  color: #5c564f;
-  font-size: 14px;
-  line-height: 1.45;
 }
 
 @media (max-width: 1180px) {
