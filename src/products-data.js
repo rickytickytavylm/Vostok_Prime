@@ -1347,19 +1347,6 @@ window.PRODUCTS_DATA = {
     ],
     "candies": [
       {
-        "title": "Кедровый грильяж",
-        "slug": "kedrovyy-grilyazh",
-        "description": "Ядро кедрового ореха с мёдом в шоколадной глазури.",
-        "weights": [
-          {
-            "label": "190 г",
-            "price": "950 ₽"
-          }
-        ],
-        "hasWhole": true,
-        "hasCut": true
-      },
-      {
         "title": "Зефир",
         "slug": "zefir-assorti",
         "description": "Воздушный зефир с нежной текстурой со вкусами ванили, манго, клубники, малины, банана, дыни, апельсина.",
@@ -1400,6 +1387,19 @@ window.PRODUCTS_DATA = {
           }
         ],
         "hasWhole": false,
+        "hasCut": true
+      },
+      {
+        "title": "Кедровый грильяж",
+        "slug": "kedrovyy-grilyazh",
+        "description": "Ядро кедрового ореха с мёдом в шоколадной глазури.",
+        "weights": [
+          {
+            "label": "190 г",
+            "price": "950 ₽"
+          }
+        ],
+        "hasWhole": true,
         "hasCut": true
       }
     ],

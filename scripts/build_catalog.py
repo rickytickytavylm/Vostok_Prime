@@ -376,9 +376,6 @@ CAKE_META: dict[str, dict] = {
         "weights": [{"label": "0,7 кг", "price": "655 ₽"}]},
 
     # ========== КОНФЕТЫ ==========
-    "kedrovyy-grilyazh": {"title": "Кедровый грильяж", "section": "candies", "desc_source": "mom",
-        "description": "Ядро кедрового ореха с мёдом в шоколадной глазури.",
-        "weights": [{"label": "190 г", "price": "950 ₽"}]},
     "zefir-assorti": {"title": "Зефир", "section": "candies", "desc_source": "mom",
         "description": "Воздушный зефир с нежной текстурой со вкусами ванили, манго, клубники, малины, банана, дыни, апельсина.",
         "weights": [{"label": "1 кг", "price": "440-450 ₽"}]},
@@ -388,6 +385,9 @@ CAKE_META: dict[str, dict] = {
     "zabaykalskaya-ptichka-konfety": {"title": "Забайкальская птичка", "section": "candies", "desc_source": "mom",
         "description": "Конфеты с воздушным ванильно-сливочным суфле в шоколадной глазури.",
         "weights": [{"label": "220 гр", "price": "290 ₽"}, {"label": "300 гр", "price": "360 ₽"}, {"label": "500 гр", "price": "670 ₽"}]},
+    "kedrovyy-grilyazh": {"title": "Кедровый грильяж", "section": "candies", "desc_source": "mom",
+        "description": "Ядро кедрового ореха с мёдом в шоколадной глазури.",
+        "weights": [{"label": "190 г", "price": "950 ₽"}]},
 
     # ========== ПИРОЖНЫЕ ==========
     "shu": {"title": "Шу", "section": "pastries", "desc_source": "mom",
