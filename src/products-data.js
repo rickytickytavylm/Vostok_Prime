@@ -648,6 +648,45 @@ window.PRODUCTS_DATA = {
         "hasCut": true
       },
       {
+        "title": "Королевский",
+        "slug": "korolevskiy",
+        "description": "Классический белый бисквит прослоен взбитыми сливками с кусочками фруктов и грецким орехом.",
+        "weights": [
+          {
+            "label": "0,8 кг",
+            "price": "1 030 ₽"
+          }
+        ],
+        "hasWhole": true,
+        "hasCut": true
+      },
+      {
+        "title": "Клубничка",
+        "slug": "klubnichka",
+        "description": "Классический белый бисквит прослоен ванильно-сливочным кремом.",
+        "weights": [
+          {
+            "label": "1 кг",
+            "price": "1 145 ₽"
+          }
+        ],
+        "hasWhole": true,
+        "hasCut": true
+      },
+      {
+        "title": "Крем-брюле",
+        "slug": "krem-bryule",
+        "description": "Классический белый бисквит пропитан сахарным сиропом, прослоен сливочным кремом на основе варёного сгущённого молока.",
+        "weights": [
+          {
+            "label": "0,8 кг",
+            "price": "925 ₽"
+          }
+        ],
+        "hasWhole": true,
+        "hasCut": true
+      },
+      {
         "title": "Кармен",
         "slug": "karmen",
         "description": "Классический шоколадный бисквит в сочетании с шоколадно-сливочным кремом.",

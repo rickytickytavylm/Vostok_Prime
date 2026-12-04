@@ -70,6 +70,12 @@ NEW_CAKES2_MAP: dict[str, tuple[str, str]] = {
     "цветы_общий.jpg": ("tsvety", "whole"),
     "малибу_общий.jpg": ("malibu", "whole"),
     "малибу_разрез.jpg": ("malibu", "cut"),
+    "королевский_общий.jpg": ("korolevskiy", "whole"),
+    "королевский_разрез.png": ("korolevskiy", "cut"),
+    "клубничка_общий.png": ("klubnichka", "whole"),
+    "клубничка_разрез.jpg": ("klubnichka", "cut"),
+    "крем_брюле_общий.jpg": ("krem-bryule", "whole"),
+    "крем_брюле_разрез.jpg": ("krem-bryule", "cut"),
 }
 
 # --- разделы на сайте (мамина структура) ---
