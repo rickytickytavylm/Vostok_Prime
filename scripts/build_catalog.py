@@ -37,7 +37,7 @@ from price_list import weights_for_title as price_weights_for_title  # noqa: E40
 # поэтому надёжнее сопоставить руками, чем парсером.
 NEW_CAKES2 = ASSETS / "new cakes2"
 NEW_CAKES2_MAP: dict[str, tuple[str, str]] = {
-    "клубничное_чудо_общий.jpg": ("klubnichnoe-chudo", "whole"),
+    "клубничное_чудо_новый.png": ("klubnichnoe-chudo", "whole"),
 
     "красный-бархат_общий.jpg": ("krasnyy-barhat", "whole"),
     "лакомка_общийjpg.jpg": ("lakomka", "whole"),
@@ -81,6 +81,8 @@ NEW_CAKES2_MAP: dict[str, tuple[str, str]] = {
     "клубничка_разрез.jpg": ("klubnichka", "cut"),
     "крем_брюле_общий.jpg": ("krem-bryule", "whole"),
     "крем_брюле_разрез.jpg": ("krem-bryule", "cut"),
+    "эскимо_общий.png": ("eskimo", "whole"),
+    "эскимо_разрез.png": ("eskimo", "cut"),
 }
 
 # --- разделы на сайте (мамина структура) ---
