@@ -60,6 +60,10 @@ NEW_CAKES2_MAP: dict[str, tuple[str, str]] = {
     "чернослив_в_шоколаде_общий.jpg": ("chernosliv-v-shokolade", "whole"),
     "эльбрус_оббщий.jpg": ("elbrus", "whole"),
     "к_чаю_общий.jpg": ("k-chayu", "whole"),
+    "север_общий.jpg": ("sever", "whole"),
+    "флирт_общий.jpg": ("flirt", "whole"),
+    "гурмэ_большой.jpg": ("gurme", "whole"),
+    "праздничный_общий.jpg": ("prazdnichnyy", "whole"),
 }
 
 # --- разделы на сайте (мамина структура) ---
@@ -259,6 +263,10 @@ CAKE_META: dict[str, dict] = {
         "note": "Ждём описание от мамы."},
 
     # ========== ПРАЗДНИЧНЫЕ ==========
+    "gurme": {"title": "Гурмэ", "section": "other", "desc_source": "pending",
+        "description": "Шоколадный праздничный торт с цветочным декором.",
+        "weights": [{"label": "1 кг", "price": "1 240 ₽"}, {"label": "1,5 кг", "price": "1 810 ₽"}],
+        "note": "Ждём полное описание от мамы."},
     "elitnyy": {"title": "Элитный", "section": "other", "desc_source": "placeholder",
         "description": "Бисквитный торт премиального уровня с изысканным кремом и декором."},
     "kurskiy": {"title": "Курский", "section": "other", "desc_source": "placeholder",

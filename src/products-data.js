@@ -174,6 +174,23 @@ window.PRODUCTS_DATA = {
     ],
     "other": [
       {
+        "title": "Гурмэ",
+        "slug": "gurme",
+        "description": "Шоколадный праздничный торт с цветочным декором.",
+        "weights": [
+          {
+            "label": "1 кг",
+            "price": "1 240 ₽"
+          },
+          {
+            "label": "1,5 кг",
+            "price": "1 810 ₽"
+          }
+        ],
+        "hasWhole": true,
+        "hasCut": false
+      },
+      {
         "title": "Элитный",
         "slug": "elitnyy",
         "description": "Бисквитный торт премиального уровня с изысканным кремом и декором.",
@@ -551,6 +568,32 @@ window.PRODUCTS_DATA = {
         ],
         "hasWhole": true,
         "hasCut": true
+      },
+      {
+        "title": "Север",
+        "slug": "sever",
+        "description": "Классический белый бисквит пропитан сиропом с десертным вином, прослоен фруктовым повидлом. Оформлен белковым кремом.",
+        "weights": [
+          {
+            "label": "0,8 кг",
+            "price": "820 ₽"
+          }
+        ],
+        "hasWhole": true,
+        "hasCut": false
+      },
+      {
+        "title": "Флирт",
+        "slug": "flirt",
+        "description": "Классический белый бисквит прослоен взбитыми сливками. Оформлен кокосовой стружкой.",
+        "weights": [
+          {
+            "label": "0,7 кг",
+            "price": "855 ₽"
+          }
+        ],
+        "hasWhole": true,
+        "hasCut": false
       },
       {
         "title": "К чаю",
