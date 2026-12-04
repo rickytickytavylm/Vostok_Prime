@@ -90,6 +90,8 @@ NEW_CAKES2_MAP: dict[str, tuple[str, str]] = {
     "маэстро_общий.png": ("maestro", "whole"),
     "шанхай_общий.jpg": ("shanhay", "whole"),
     "гурмэ_разрез.jpg": ("gurme", "cut"),
+    "домашний_общий.jpg": ("domashniy", "whole"),
+    "домашний_разрез.png": ("domashniy", "cut"),
 }
 
 # --- разделы на сайте (мамина структура) ---
@@ -433,9 +435,8 @@ CATALOG_SOURCE_MAP: dict[str, tuple[str, str]] = {
     "shokoladnyy-glyamur.jpg": ("shokoladnyy-glyamur", "whole"),
 }
 
-# В «Домашнем» по согласованию используется только общий вид.
 # У «Царского (вареная сгущёнка)» разрез отключён — фото не того торта.
-EXCLUDED_IMAGE_VIEWS = {("domashniy", "cut"), ("tsarskiy", "cut")}
+EXCLUDED_IMAGE_VIEWS = {("tsarskiy", "cut")}
 
 
 def parse_new_cake_name_fixed(filename: str) -> tuple[str, str] | None:
