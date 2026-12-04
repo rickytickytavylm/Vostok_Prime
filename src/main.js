@@ -23,8 +23,10 @@ let currentView = "home";
 let chatInited = false;
 let chatBusy = false;
 const chatMessages = []; // { role, content }
-// Карточка товара всегда возвращает к ленте продукции на главной.
+// Карточка товара возвращает к ленте продукции на главной.
 const backHash = "#products";
+// Откуда открыли карточку: раздел, прокрутка ленты и страницы.
+let listReturn = null;
 let userNavigated = false;
 // Запоминаем позицию скролла для каждой «списочной» страницы (главная/каталог),
 // чтобы при возврате с карточки товара попадать на ленту, а не в самый верх.
@@ -123,14 +125,13 @@ tabbar?.querySelectorAll(".tabbar__item").forEach((item) => {
 
 const createProductCard = (product, index) => {
   const weights = product.weights;
-  const { imageMain, imageWhole, imageCut } = getProductImages(product);
-  const weightImages = [imageWhole, imageCut];
+  const { imageMain } = getProductImages(product);
   const weightMarkup =
     weights.length > 1
       ? `<div class="product-card__weights">${weights
           .map(
             (weight, weightIndex) =>
-              `<button class="product-card__weight${weightIndex === 0 ? " product-card__weight--active" : ""}" type="button" data-price="${weight.price}" data-img="${weightImages[weightIndex] || ""}">${weight.label}</button>`
+              `<button class="product-card__weight${weightIndex === 0 ? " product-card__weight--active" : ""}" type="button" data-price="${weight.price}">${weight.label}</button>`
           )
           .join("")}</div>`
       : `<p class="product-card__single-weight">${weights[0].label}</p>`;
@@ -247,17 +248,12 @@ const bindProductDetailInteractions = (container) => {
   const priceValue = container.querySelector("[data-price-value]");
   const priceWeight = container.querySelector("[data-price-weight]");
 
-  weightButtons.forEach((button, index) => {
+  weightButtons.forEach((button) => {
     button.addEventListener("click", () => {
       weightButtons.forEach((item) => item.classList.remove("is-active"));
       button.classList.add("is-active");
       if (priceValue) priceValue.textContent = button.dataset.price || "";
       if (priceWeight) priceWeight.textContent = `за ${button.dataset.label || ""}`;
-      const galleryImage = images[index];
-      if (galleryImage) {
-        images.forEach((image) => image.classList.toggle("is-active", image === galleryImage));
-        thumbs.forEach((thumb) => thumb.classList.toggle("is-active", thumb.dataset.galleryThumb === String(index)));
-      }
     });
   });
 };
@@ -281,7 +277,14 @@ const bindProductInteractions = () => {
 
     const openFromCard = () => {
       if (productsGrid?.dataset.suppressClick) return;
-      if (product) location.hash = `#/p/${activeCategory}/${productKey(product, index)}`;
+      if (!product) return;
+      listReturn = {
+        category: activeCategory,
+        key: productKey(product, index),
+        scrollLeft: productsGrid ? productsGrid.scrollLeft : 0,
+        scrollY: window.scrollY,
+      };
+      location.hash = `#/p/${activeCategory}/${productKey(product, index)}`;
     };
 
     card.addEventListener("click", openFromCard);
@@ -298,8 +301,6 @@ const bindProductInteractions = () => {
         weights.forEach((item) => item.classList.remove("product-card__weight--active"));
         weight.classList.add("product-card__weight--active");
         if (price) price.textContent = weight.dataset.price || "";
-        const img = card.querySelector(".product-card__img");
-        if (img && weight.dataset.img) img.src = weight.dataset.img;
       });
     });
   });
@@ -312,12 +313,12 @@ const updateProductTabsIndicator = (tab = productTabs.find((item) => item.classL
   productTabsIndicator.style.transform = `translateX(${tab.offsetLeft - productTabsIndicator.offsetLeft}px)`;
 };
 
-const renderProducts = () => {
+const renderProducts = ({ scrollLeft = 0 } = {}) => {
   if (!productsGrid) return;
   const categoryProducts = catalog.products[activeCategory] || [];
 
   productsGrid.innerHTML = categoryProducts.map(createProductCard).join("");
-  productsGrid.scrollLeft = 0;
+  productsGrid.scrollLeft = scrollLeft;
   bindProductInteractions();
   updateArrowState();
 };
@@ -331,7 +332,7 @@ const getProductScrollStep = () => {
   return firstCard.getBoundingClientRect().width + gap;
 };
 
-const setActiveCategory = (tab) => {
+const setActiveCategory = (tab, { scrollLeft = 0 } = {}) => {
   activeCategory = tab.dataset.category || catalog.sections[0]?.id || "classic";
 
   productTabs.forEach((item) => {
@@ -343,7 +344,7 @@ const setActiveCategory = (tab) => {
   tab.setAttribute("aria-selected", "true");
   updateProductTabsIndicator(tab);
 
-  renderProducts();
+  renderProducts({ scrollLeft });
 };
 
 const buildProductTabs = () => {
@@ -437,6 +438,46 @@ const restoreListScroll = (hash) => {
   return false;
 };
 
+const originFromHash = (hash) => {
+  const parts = String(hash || "").replace(/^#\/?/, "").split("/").filter(Boolean);
+  if (parts[0] !== "p" || !parts[1]) return null;
+  return { category: parts[1], key: parts[2] || "", scrollLeft: null, scrollY: null };
+};
+
+const revealProductCard = (category, key) => {
+  if (!productsGrid || !key) return;
+  const { index } = findProduct(category, key);
+  if (index < 0) return;
+  const card = productsGrid.querySelector(`[data-product-index="${index}"]`);
+  if (!card) return;
+  const left = card.offsetLeft - (productsGrid.clientWidth - card.offsetWidth) / 2;
+  productsGrid.scrollLeft = Math.max(0, left);
+};
+
+const restoreListPosition = (origin) => {
+  if (!origin?.category) return;
+  const tab = productTabs.find((item) => item.dataset.category === origin.category);
+  if (tab && activeCategory !== origin.category) {
+    setActiveCategory(tab, { scrollLeft: origin.scrollLeft || 0 });
+  }
+
+  const apply = () => {
+    if (tab) tab.scrollIntoView({ inline: "nearest", block: "nearest", behavior: "instant" });
+    if (!productsGrid) return;
+    if (origin.scrollLeft != null) productsGrid.scrollLeft = origin.scrollLeft;
+    else revealProductCard(origin.category, origin.key);
+    if (origin.scrollY != null) {
+      window.scrollTo({ top: origin.scrollY, left: 0, behavior: "instant" });
+    } else {
+      document.getElementById("products")?.scrollIntoView();
+    }
+  };
+
+  apply();
+  requestAnimationFrame(() => requestAnimationFrame(apply));
+  window.setTimeout(apply, 60);
+};
+
 const router = () => {
   closeMenu();
 
@@ -459,8 +500,16 @@ const router = () => {
     return;
   }
 
+  const fromProduct = currentView === "product";
+  const returnOrigin = fromProduct ? (listReturn || originFromHash(prevHash)) : null;
+
   showView("home");
   setTitle("");
+
+  if (returnOrigin) {
+    restoreListPosition(returnOrigin);
+    return;
+  }
 
   if (restoreListScroll(location.hash)) {
     return;

@@ -1254,7 +1254,7 @@ window.PRODUCTS_DATA = {
           }
         ],
         "hasWhole": true,
-        "hasCut": false
+        "hasCut": true
       },
       {
         "title": "Картошка",

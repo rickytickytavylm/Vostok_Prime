@@ -412,6 +412,7 @@ CATALOG_SOURCE_MAP: dict[str, tuple[str, str]] = {
     "zabaykalskiy-bagulnik-cut.png": ("zabaykalskiy-bagulnik", "cut"),
     "zabaykalskaya-ptichka-box-cut.png": ("zabaykalskaya-ptichka-konfety", "cut"),
     "shu-whole.png": ("shu", "whole"),
+    "shu-cut.png": ("shu", "cut"),
     "kartoshka-whole.png": ("kartoshka", "whole"),
     "napoleon-pastry-whole.png": ("napoleon-pirozhnoe", "whole"),
     "tsarskiy-klubnichnyy.jpg": ("tsarskiy-klubnichnyy", "whole"),
