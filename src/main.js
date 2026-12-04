@@ -52,14 +52,19 @@ const findProduct = (categoryId, key) => {
 const getProductImages = (product) => {
   const imageWhole = product.images?.whole || (product.hasWhole && product.slug ? `./assets/webp/cakes/${product.slug}-whole.webp` : "");
   const imageCut = product.images?.cut || (product.hasCut && product.slug ? `./assets/webp/cakes/${product.slug}-cut.webp` : "");
-  const hasWhole = Boolean(imageWhole);
-  const hasCut = Boolean(imageCut);
+  const named = Array.isArray(product.photos) ? product.photos.filter((photo) => photo && photo.src) : [];
+  const gallery = named.length
+    ? named.map((photo) => ({ src: photo.src, label: photo.label || "Фото", cut: false }))
+    : [imageWhole && { src: imageWhole, label: "Целый", cut: false }, imageCut && { src: imageCut, label: "В разрезе", cut: true }].filter(Boolean);
+  const hasWhole = named.length > 0 || Boolean(imageWhole);
+  const hasCut = !named.length && Boolean(imageCut);
   return {
     hasWhole,
     hasCut,
-    imageWhole,
-    imageCut,
-    imageMain: imageWhole || imageCut,
+    imageWhole: named[0]?.src || imageWhole,
+    imageCut: named.length ? "" : imageCut,
+    imageMain: named[0]?.src || imageWhole || imageCut,
+    gallery,
     showSwitcher: hasWhole && hasCut,
   };
 };
@@ -152,20 +157,23 @@ const createProductCard = (product, index) => {
   </article>`;
 };
 
-const buildProductDetail = (product, categoryId) => {
-  const { imageWhole, imageCut, hasWhole, hasCut, imageMain } = getProductImages(product);
-  const weights = product.weights;
+const galleryAlt = (product, image) => {
+  if (image.cut) return `${product.title} в разрезе`;
+  if (image.label && image.label !== "Целый" && image.label !== "Фото") return `${product.title}: ${image.label}`;
+  return product.title;
+};
 
-  const images = [];
-  if (hasWhole) images.push({ src: imageWhole, label: "Целый", cut: false });
-  if (hasCut) images.push({ src: imageCut, label: "В разрезе", cut: true });
+const buildProductDetail = (product, categoryId) => {
+  const { gallery, imageMain } = getProductImages(product);
+  const weights = product.weights;
+  const images = gallery;
 
   const stageMarkup = imageMain
     ? `<div class="product-gallery__stage">
          ${images
            .map(
              (image, index) =>
-               `<img class="product-gallery__img${index === 0 ? " is-active" : ""}" src="${image.src}" alt="${product.title}${image.cut ? " в разрезе" : ""}" data-gallery-img="${index}" />`
+               `<img class="product-gallery__img${index === 0 ? " is-active" : ""}" src="${image.src}" alt="${galleryAlt(product, image)}" data-gallery-img="${index}" />`
            )
            .join("")}
        </div>`

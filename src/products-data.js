@@ -1082,7 +1082,7 @@ window.PRODUCTS_DATA = {
       {
         "title": "Трюфельный",
         "slug": "tryufelnyy",
-        "description": "Насыщенный шоколадный вкус с трюфельной начинкой и бархатистым кремом.",
+        "description": "Тонкий шоколадный бисквит на сгущённом молоке в сочетании со сливочно-шоколадным муссом.",
         "weights": [
           {
             "label": "0,8 кг",
@@ -1172,7 +1172,25 @@ window.PRODUCTS_DATA = {
           }
         ],
         "hasWhole": true,
-        "hasCut": false
+        "hasCut": false,
+        "photos": [
+          {
+            "src": "./assets/webp/cakes/korzinochka-kokos.webp",
+            "label": "Кокос"
+          },
+          {
+            "src": "./assets/webp/cakes/korzinochka-klubnika.webp",
+            "label": "Клубника"
+          },
+          {
+            "src": "./assets/webp/cakes/korzinochka-vishnya.webp",
+            "label": "Вишня"
+          },
+          {
+            "src": "./assets/webp/cakes/korzinochka-malina.webp",
+            "label": "Малина"
+          }
+        ]
       },
       {
         "title": "Эклеры",
@@ -1259,7 +1277,7 @@ window.PRODUCTS_DATA = {
       {
         "title": "Картошка",
         "slug": "kartoshka",
-        "description": "Пирожное из шоколадной бисквитной крошки с кремом.",
+        "description": "Пирожное из бисквитной крошки, смешанной с какао и ванильно-сливочным кремом.",
         "weights": [
           {
             "label": "0,42 кг / уп.",
@@ -1302,6 +1320,20 @@ window.PRODUCTS_DATA = {
       }
     ],
     "candies": [
+      {
+        "title": "Кедровый грильяж",
+        "slug": "kedrovyy-grilyazh",
+        "description": "Ядро кедрового ореха с мёдом в шоколадной глазури.",
+        "weights": [
+          {
+            "label": "190 г",
+            "price": "950 ₽"
+          }
+        ],
+        "hasWhole": false,
+        "hasCut": false,
+        "note": "Ждём фото для карточки."
+      },
       {
         "title": "Зефир",
         "slug": "zefir-assorti",

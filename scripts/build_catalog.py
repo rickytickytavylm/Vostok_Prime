@@ -276,7 +276,13 @@ CAKE_META: dict[str, dict] = {
         "weights": [{"label": "0,8 кг", "price": "840 ₽"}]},
     "korzinochka": {"title": "Корзиночка", "section": "pastries", "desc_source": "mom",
         "description": "Корзиночка из песочного теста, наполнена яблочным повидлом, украшена белковым кремом, консервированной вишней или желейной ягодой.",
-        "weights": [{"label": "160 гр", "price": "265 ₽"}]},
+        "weights": [{"label": "160 гр", "price": "265 ₽"}],
+        "photos": [
+            {"src": "./assets/webp/cakes/korzinochka-kokos.webp", "label": "Кокос"},
+            {"src": "./assets/webp/cakes/korzinochka-klubnika.webp", "label": "Клубника"},
+            {"src": "./assets/webp/cakes/korzinochka-vishnya.webp", "label": "Вишня"},
+            {"src": "./assets/webp/cakes/korzinochka-malina.webp", "label": "Малина"},
+        ]},
     "eklery": {"title": "Эклеры", "section": "pastries", "desc_source": "mom",
         "description": "Заварное тесто с варёной сгущёнкой или белково-сливочным кремом.",
         "weights": [{"label": "50 гр", "price": "80-90 ₽"}]},
@@ -334,8 +340,8 @@ CAKE_META: dict[str, dict] = {
         "note": "Ждём описание от мамы."},
     "vishnya-so-slivkami": {"title": "Вишня со сливками", "section": "other", "desc_source": "placeholder",
         "description": "Нежный бисквит с вишнёвой начинкой и воздушными сливками."},
-    "tryufelnyy": {"title": "Трюфельный", "section": "homemade", "desc_source": "placeholder",
-        "description": "Насыщенный шоколадный вкус с трюфельной начинкой и бархатистым кремом."},
+    "tryufelnyy": {"title": "Трюфельный", "section": "homemade", "desc_source": "mom",
+        "description": "Тонкий шоколадный бисквит на сгущённом молоке в сочетании со сливочно-шоколадным муссом."},
     "elbrus": {"title": "Эльбрус", "section": "other", "desc_source": "pending",
         "description": "Бисквитный торт со сливочным кремом и воздушным безе.",
         "weights": [{"label": "0,9 кг", "price": "уточняйте"}],
@@ -368,6 +374,10 @@ CAKE_META: dict[str, dict] = {
         "weights": [{"label": "0,7 кг", "price": "655 ₽"}]},
 
     # ========== КОНФЕТЫ ==========
+    "kedrovyy-grilyazh": {"title": "Кедровый грильяж", "section": "candies", "desc_source": "mom",
+        "description": "Ядро кедрового ореха с мёдом в шоколадной глазури.",
+        "weights": [{"label": "190 г", "price": "950 ₽"}],
+        "note": "Ждём фото для карточки."},
     "zefir-assorti": {"title": "Зефир", "section": "candies", "desc_source": "mom",
         "description": "Воздушный зефир с нежной текстурой со вкусами ванили, манго, клубники, малины, банана, дыни, апельсина.",
         "weights": [{"label": "1 кг", "price": "440-450 ₽"}]},
@@ -383,7 +393,7 @@ CAKE_META: dict[str, dict] = {
         "description": "Заварное тесто с хрустящей корочкой (кракелин) с начинкой из заварного крема.",
         "weights": [{"label": "0,06 кг", "price": "85 ₽"}]},
     "kartoshka": {"title": "Картошка", "section": "pastries", "desc_source": "mom",
-        "description": "Пирожное из шоколадной бисквитной крошки с кремом.",
+        "description": "Пирожное из бисквитной крошки, смешанной с какао и ванильно-сливочным кремом.",
         "weights": [{"label": "0,42 кг / уп.", "price": "350 ₽"}]},
     "napoleon-pirozhnoe": {"title": "Пирожное «Наполеон»", "section": "pastries", "desc_source": "mom",
         "description": "Тонкие слои слоёного теста в сочетании с белковым кремом.",
@@ -414,6 +424,11 @@ CATALOG_SOURCE_MAP: dict[str, tuple[str, str]] = {
     "shu-whole.png": ("shu", "whole"),
     "shu-cut.png": ("shu", "cut"),
     "kartoshka-whole.png": ("kartoshka", "whole"),
+    "korzinochka-whole.png": ("korzinochka", "whole"),
+    "korzinochka-kokos.png": ("korzinochka", "kokos"),
+    "korzinochka-klubnika.png": ("korzinochka", "klubnika"),
+    "korzinochka-vishnya.png": ("korzinochka", "vishnya"),
+    "korzinochka-malina.png": ("korzinochka", "malina"),
     "napoleon-pastry-whole.png": ("napoleon-pirozhnoe", "whole"),
     "tsarskiy-klubnichnyy.jpg": ("tsarskiy-klubnichnyy", "whole"),
     "tsarskiy-klubnichnyy-cut.jpg": ("tsarskiy-klubnichnyy", "cut"),
@@ -594,11 +609,13 @@ def product_item(slug: str, meta: dict, catalog: dict) -> dict:
         "slug": slug,
         "description": meta["description"],
         "weights": weights,
-        "hasWhole": "whole" in imgs,
+        "hasWhole": "whole" in imgs or bool(meta.get("photos")),
         "hasCut": "cut" in imgs,
     }
     if meta.get("note"):
         item["note"] = meta["note"]
+    if meta.get("photos"):
+        item["photos"] = meta["photos"]
     return item
 
 
