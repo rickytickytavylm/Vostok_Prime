@@ -570,6 +570,19 @@ window.PRODUCTS_DATA = {
         "hasCut": true
       },
       {
+        "title": "Подарочный",
+        "slug": "podarochnyy",
+        "description": "Классический белый бисквит прослоен сливочным кремом на основе варёного сгущённого молока. Оформлен жареным арахисом.",
+        "weights": [
+          {
+            "label": "0,8 кг",
+            "price": "1 085 ₽"
+          }
+        ],
+        "hasWhole": true,
+        "hasCut": false
+      },
+      {
         "title": "Север",
         "slug": "sever",
         "description": "Классический белый бисквит пропитан сиропом с десертным вином, прослоен фруктовым повидлом. Оформлен белковым кремом.",
@@ -707,6 +720,19 @@ window.PRODUCTS_DATA = {
           {
             "label": "0,8 кг",
             "price": "915 ₽"
+          }
+        ],
+        "hasWhole": true,
+        "hasCut": false
+      },
+      {
+        "title": "Ёжик",
+        "slug": "yozhik",
+        "description": "Бисквитная крошка с добавлением какао и ванильно-сливочного крема.",
+        "weights": [
+          {
+            "label": "1,0 кг",
+            "price": "580 ₽"
           }
         ],
         "hasWhole": true,
@@ -1330,9 +1356,8 @@ window.PRODUCTS_DATA = {
             "price": "950 ₽"
           }
         ],
-        "hasWhole": false,
-        "hasCut": false,
-        "note": "Ждём фото для карточки."
+        "hasWhole": true,
+        "hasCut": true
       },
       {
         "title": "Зефир",
