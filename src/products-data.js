@@ -551,6 +551,19 @@ window.PRODUCTS_DATA = {
         ],
         "hasWhole": true,
         "hasCut": true
+      },
+      {
+        "title": "К чаю",
+        "slug": "k-chayu",
+        "description": "Классический шоколадный бисквит в сочетании с ванильно-сливочным кремом.",
+        "weights": [
+          {
+            "label": "0,8 кг",
+            "price": "915 ₽"
+          }
+        ],
+        "hasWhole": true,
+        "hasCut": false
       }
     ],
     "homemade": [
