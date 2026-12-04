@@ -583,6 +583,32 @@ window.PRODUCTS_DATA = {
         "hasCut": false
       },
       {
+        "title": "Рафаэлло",
+        "slug": "rafaello",
+        "description": "Классический белый бисквит пропитан сиропом «Миндаль», прослоен взбитыми сливками с варёным сгущённым молоком. Оформлен кокосовой стружкой и вафельными шариками.",
+        "weights": [
+          {
+            "label": "0,8 кг",
+            "price": "970 ₽"
+          }
+        ],
+        "hasWhole": true,
+        "hasCut": false
+      },
+      {
+        "title": "Нежность",
+        "slug": "nezhnost",
+        "description": "Классический белый бисквит пропитан сахарным сиропом в сочетании с ванильно-сливочным кремом.",
+        "weights": [
+          {
+            "label": "0,8 кг",
+            "price": "905 ₽"
+          }
+        ],
+        "hasWhole": true,
+        "hasCut": false
+      },
+      {
         "title": "Флирт",
         "slug": "flirt",
         "description": "Классический белый бисквит прослоен взбитыми сливками. Оформлен кокосовой стружкой.",
@@ -590,6 +616,45 @@ window.PRODUCTS_DATA = {
           {
             "label": "0,7 кг",
             "price": "855 ₽"
+          }
+        ],
+        "hasWhole": true,
+        "hasCut": false
+      },
+      {
+        "title": "Цветы",
+        "slug": "tsvety",
+        "description": "Классический белый бисквит в сочетании с яблочным повидлом и взбитыми сливками.",
+        "weights": [
+          {
+            "label": "0,8 кг",
+            "price": "1 085 ₽"
+          }
+        ],
+        "hasWhole": true,
+        "hasCut": false
+      },
+      {
+        "title": "Малибу",
+        "slug": "malibu",
+        "description": "Бисквит с орехом и сливочным кремом.",
+        "weights": [
+          {
+            "label": "0,9 кг",
+            "price": "1 115 ₽"
+          }
+        ],
+        "hasWhole": true,
+        "hasCut": true
+      },
+      {
+        "title": "Кармен",
+        "slug": "karmen",
+        "description": "Классический шоколадный бисквит в сочетании с шоколадно-сливочным кремом.",
+        "weights": [
+          {
+            "label": "0,8 кг",
+            "price": "925 ₽"
           }
         ],
         "hasWhole": true,

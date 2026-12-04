@@ -64,6 +64,12 @@ NEW_CAKES2_MAP: dict[str, tuple[str, str]] = {
     "флирт_общий.jpg": ("flirt", "whole"),
     "гурмэ_большой.jpg": ("gurme", "whole"),
     "праздничный_общий.jpg": ("prazdnichnyy", "whole"),
+    "рафаэлло_общий.jpg": ("rafaello", "whole"),
+    "кармен_общий.jpg": ("karmen", "whole"),
+    "нежность_общий.jpg": ("nezhnost", "whole"),
+    "цветы_общий.jpg": ("tsvety", "whole"),
+    "малибу_общий.jpg": ("malibu", "whole"),
+    "малибу_разрез.jpg": ("malibu", "cut"),
 }
 
 # --- разделы на сайте (мамина структура) ---
@@ -117,6 +123,10 @@ CAKE_META: dict[str, dict] = {
         "description": "Бисквитная крошка с добавлением какао и ванильно-сливочного крема."},
     "karmen": {"title": "Кармен", "section": "classic", "desc_source": "mom",
         "description": "Классический шоколадный бисквит в сочетании с шоколадно-сливочным кремом."},
+    "malibu": {"title": "Малибу", "section": "classic", "desc_source": "pending",
+        "description": "Бисквит с орехом и сливочным кремом.",
+        "weights": [{"label": "0,9 кг", "price": "1 115 ₽"}],
+        "note": "Ждём полное описание от мамы."},
     # ========== КЛАССИЧЕСКИЕ (письмо 28 мая, 12 шт) ==========
     "shokoladno-orehovyy": {"title": "Шоколадно-ореховый", "section": "classic", "desc_source": "mom",
         "description": "Классический бисквит на варёном сгущённом молоке прослоен взбитыми сливками с варёным сгущённым молоком, арахисом и солёной карамелью."},
