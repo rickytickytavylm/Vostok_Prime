@@ -693,6 +693,61 @@ function initAwards() {
   dialog.addEventListener("click", (event) => {
     if (event.target === dialog) dialog.close();
   });
+  bindAwardStrip(document.querySelector("[data-awards-track]"));
+}
+
+function bindAwardStrip(track) {
+  if (!track || track.dataset.stripBound) return;
+  track.dataset.stripBound = "1";
+
+  track.addEventListener("click", (event) => {
+    if (!track.dataset.suppressClick) return;
+    event.preventDefault();
+    event.stopPropagation();
+  }, true);
+
+  track.addEventListener("wheel", (event) => {
+    const max = track.scrollWidth - track.clientWidth;
+    if (max <= 1 || Math.abs(event.deltaX) > Math.abs(event.deltaY)) return;
+    const delta = event.deltaMode === 1 ? event.deltaY * 18 : event.deltaY;
+    const atStart = track.scrollLeft <= 0 && delta < 0;
+    const atEnd = track.scrollLeft >= max - 1 && delta > 0;
+    if (atStart || atEnd) return;
+    event.preventDefault();
+    track.scrollLeft += delta;
+  }, { passive: false });
+
+  let drag = null;
+  const endDrag = (event) => {
+    if (!drag || drag.id !== event.pointerId) return;
+    const moved = drag.moved;
+    drag = null;
+    track.classList.remove("is-dragging");
+    if (!moved) return;
+    track.dataset.suppressClick = "1";
+    window.setTimeout(() => {
+      delete track.dataset.suppressClick;
+    }, 50);
+  };
+
+  track.addEventListener("pointerdown", (event) => {
+    if (event.pointerType === "touch" || event.button !== 0) return;
+    if (track.scrollWidth <= track.clientWidth + 1) return;
+    drag = { x: event.clientX, left: track.scrollLeft, moved: false, id: event.pointerId };
+  });
+
+  track.addEventListener("pointermove", (event) => {
+    if (!drag || drag.id !== event.pointerId) return;
+    const dx = event.clientX - drag.x;
+    if (Math.abs(dx) > 6) {
+      drag.moved = true;
+      track.classList.add("is-dragging");
+    }
+    if (drag.moved) track.scrollLeft = drag.left - dx;
+  });
+
+  track.addEventListener("pointerup", endDrag);
+  track.addEventListener("pointercancel", endDrag);
 }
 
 function initReveal() {
@@ -711,8 +766,7 @@ function initReveal() {
     ".factory-link",
     ".advantage-card",
     ".awards__lead",
-    ".award-trophy",
-    ".award-doc",
+    ".awards__track",
     ".purchase-order__item",
     ".footer__top",
     ".footer__col",
