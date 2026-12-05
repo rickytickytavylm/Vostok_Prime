@@ -129,7 +129,7 @@ CAKE_META: dict[str, dict] = {
         "description": "Классический белый бисквит прослоен взбитыми сливками с клубничным вкусом. Оформлен воздушным рисом."},
     "lavandovyy": {"title": "Лавандовый", "section": "classic", "desc_source": "mom",
         "description": "Лавандовый бисквит прослоен взбитыми сливками и конфитюром «Черника»."},
-    "tsvety": {"title": "Цветы", "section": "classic", "desc_source": "mom",
+    "tsvety": {"title": "Цветы", "section": "homemade", "desc_source": "mom",
         "description": "Классический белый бисквит в сочетании с яблочным повидлом и взбитыми сливками."},
     "krem-bryule": {"title": "Крем-брюле", "section": "classic", "desc_source": "mom",
         "description": "Классический белый бисквит пропитан сахарным сиропом, прослоен сливочным кремом на основе варёного сгущённого молока."},

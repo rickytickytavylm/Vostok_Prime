@@ -635,19 +635,6 @@ window.PRODUCTS_DATA = {
         "hasCut": true
       },
       {
-        "title": "Цветы",
-        "slug": "tsvety",
-        "description": "Классический белый бисквит в сочетании с яблочным повидлом и взбитыми сливками.",
-        "weights": [
-          {
-            "label": "0,8 кг",
-            "price": "1 085 ₽"
-          }
-        ],
-        "hasWhole": true,
-        "hasCut": true
-      },
-      {
         "title": "Малибу",
         "slug": "malibu",
         "description": "Бисквит с орехом и сливочным кремом.",
@@ -1113,6 +1100,19 @@ window.PRODUCTS_DATA = {
           {
             "label": "0,8 кг",
             "price": "1 040 ₽"
+          }
+        ],
+        "hasWhole": true,
+        "hasCut": true
+      },
+      {
+        "title": "Цветы",
+        "slug": "tsvety",
+        "description": "Классический белый бисквит в сочетании с яблочным повидлом и взбитыми сливками.",
+        "weights": [
+          {
+            "label": "0,8 кг",
+            "price": "1 085 ₽"
           }
         ],
         "hasWhole": true,
