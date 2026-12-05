@@ -279,7 +279,6 @@ CAKE_META: dict[str, dict] = {
         "description": "Корзиночка из песочного теста, наполнена яблочным повидлом, украшена белковым кремом, консервированной вишней или желейной ягодой.",
         "weights": [{"label": "160 гр", "price": "265 ₽"}],
         "photos": [
-            {"src": "./assets/webp/cakes/korzinochka-klubnika.webp", "label": "Клубника"},
             {"src": "./assets/webp/cakes/korzinochka-vishnya.webp", "label": "Вишня"},
             {"src": "./assets/webp/cakes/korzinochka-malina.webp", "label": "Малина"},
         ]},
@@ -436,8 +435,7 @@ CATALOG_SOURCE_MAP: dict[str, tuple[str, str]] = {
     "kedrovyy-grilyazh-whole.png": ("kedrovyy-grilyazh", "whole"),
     "kedrovyy-grilyazh-cut.png": ("kedrovyy-grilyazh", "cut"),
     "korzinochka-chernika.png": ("korzinochka-chernika", "whole"),
-    "korzinochka-kokos.png": ("korzinochka", "whole"),
-    "korzinochka-klubnika.png": ("korzinochka", "klubnika"),
+    "korzinochka-klubnika.png": ("korzinochka", "whole"),
     "korzinochka-vishnya.png": ("korzinochka", "vishnya"),
     "korzinochka-malina.png": ("korzinochka", "malina"),
     "napoleon-pastry-whole.png": ("napoleon-pirozhnoe", "whole"),

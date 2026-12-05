@@ -1265,7 +1265,6 @@
       "slug": "korzinochka",
       "images": {
         "whole": "./assets/webp/cakes/korzinochka-whole.webp",
-        "klubnika": "./assets/webp/cakes/korzinochka-klubnika.webp",
         "malina": "./assets/webp/cakes/korzinochka-malina.webp",
         "vishnya": "./assets/webp/cakes/korzinochka-vishnya.webp"
       },
@@ -1277,11 +1276,6 @@
         },
         {
           "file": "assets\\catalog-source\\korzinochka-klubnika.png",
-          "view": "klubnika",
-          "origin": "new"
-        },
-        {
-          "file": "assets\\catalog-source\\korzinochka-kokos.png",
           "view": "whole",
           "origin": "new"
         },
@@ -3425,10 +3419,6 @@
         "hasWhole": true,
         "hasCut": false,
         "photos": [
-          {
-            "src": "./assets/webp/cakes/korzinochka-klubnika.webp",
-            "label": "Клубника"
-          },
           {
             "src": "./assets/webp/cakes/korzinochka-vishnya.webp",
             "label": "Вишня"

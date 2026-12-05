@@ -1216,10 +1216,6 @@ window.PRODUCTS_DATA = {
         "hasCut": false,
         "photos": [
           {
-            "src": "./assets/webp/cakes/korzinochka-klubnika.webp",
-            "label": "Клубника"
-          },
-          {
             "src": "./assets/webp/cakes/korzinochka-vishnya.webp",
             "label": "Вишня"
           },
