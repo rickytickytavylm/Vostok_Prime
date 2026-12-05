@@ -385,9 +385,6 @@ CAKE_META: dict[str, dict] = {
     "zabaykalskaya-ptichka-konfety": {"title": "Забайкальская птичка", "section": "candies", "desc_source": "mom",
         "description": "Конфеты с воздушным ванильно-сливочным суфле в шоколадной глазури.",
         "weights": [{"label": "220 гр", "price": "290 ₽"}, {"label": "300 гр", "price": "360 ₽"}, {"label": "500 гр", "price": "670 ₽"}]},
-    "kedrovyy-grilyazh": {"title": "Кедровый грильяж", "section": "candies", "desc_source": "mom",
-        "description": "Ядро кедрового ореха с мёдом в шоколадной глазури.",
-        "weights": [{"label": "190 г", "price": "950 ₽"}]},
 
     # ========== ПИРОЖНЫЕ ==========
     "shu": {"title": "Шу", "section": "pastries", "desc_source": "mom",
@@ -425,8 +422,6 @@ CATALOG_SOURCE_MAP: dict[str, tuple[str, str]] = {
     "shu-whole.png": ("shu", "whole"),
     "shu-cut.png": ("shu", "cut"),
     "kartoshka-whole.png": ("kartoshka", "whole"),
-    "kedrovyy-grilyazh-whole.png": ("kedrovyy-grilyazh", "whole"),
-    "kedrovyy-grilyazh-cut.png": ("kedrovyy-grilyazh", "cut"),
     "korzinochka-whole.png": ("korzinochka", "whole"),
     "korzinochka-kokos.png": ("korzinochka", "kokos"),
     "korzinochka-klubnika.png": ("korzinochka", "klubnika"),

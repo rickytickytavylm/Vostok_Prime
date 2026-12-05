@@ -1388,19 +1388,6 @@ window.PRODUCTS_DATA = {
         ],
         "hasWhole": false,
         "hasCut": true
-      },
-      {
-        "title": "Кедровый грильяж",
-        "slug": "kedrovyy-grilyazh",
-        "description": "Ядро кедрового ореха с мёдом в шоколадной глазури.",
-        "weights": [
-          {
-            "label": "190 г",
-            "price": "950 ₽"
-          }
-        ],
-        "hasWhole": true,
-        "hasCut": true
       }
     ],
     "cookies": []
