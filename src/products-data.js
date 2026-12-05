@@ -191,6 +191,19 @@ window.PRODUCTS_DATA = {
         "hasCut": true
       },
       {
+        "title": "Букет",
+        "slug": "buket",
+        "description": "Праздничный торт, оформленный розами из розового и белого крема.",
+        "weights": [
+          {
+            "label": "0,8 кг",
+            "price": "1 050 ₽"
+          }
+        ],
+        "hasWhole": true,
+        "hasCut": true
+      },
+      {
         "title": "Элитный",
         "slug": "elitnyy",
         "description": "Бисквитный торт премиального уровня с изысканным кремом и декором.",
