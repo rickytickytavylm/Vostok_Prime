@@ -134,12 +134,33 @@
     "domashniy": {
       "slug": "domashniy",
       "images": {
-        "whole": "./assets/webp/cakes/domashniy-whole.webp"
+        "whole": "./assets/webp/cakes/domashniy-whole.webp",
+        "cut": "./assets/webp/cakes/domashniy-cut.webp"
       },
       "sources": [
         {
           "file": "assets\\new cakes\\домашний-общий.jpg",
           "view": "whole",
+          "origin": "new"
+        },
+        {
+          "file": "assets\\new cakes\\домашний-разрез.jpg",
+          "view": "cut",
+          "origin": "new"
+        },
+        {
+          "file": "assets\\new cakes2\\домашний_общий.jpg",
+          "view": "whole",
+          "origin": "new"
+        },
+        {
+          "file": "assets\\new cakes2\\домашний_разрез.png",
+          "view": "cut",
+          "origin": "new"
+        },
+        {
+          "file": "assets\\new cakes2\\домашний_разрез_эталон.jpg",
+          "view": "cut",
           "origin": "new"
         }
       ],
@@ -511,6 +532,11 @@
           "file": "assets\\new cakes\\праздничный-рразрез.jpg",
           "view": "cut",
           "origin": "new"
+        },
+        {
+          "file": "assets\\new cakes2\\праздничный_общий.jpg",
+          "view": "whole",
+          "origin": "new"
         }
       ],
       "title": "Праздничный",
@@ -588,18 +614,24 @@
       "title": "Шоколадно-ореховый",
       "section": "classic",
       "biscuit": null,
-      "description": "Шоколадный торт с карамелью, арахисом и нежным кремом.",
-      "desc_source": "placeholder"
+      "description": "Классический бисквит на варёном сгущённом молоке прослоен взбитыми сливками с варёным сгущённым молоком, арахисом и солёной карамелью.",
+      "desc_source": "mom"
     },
     "soblazn": {
       "slug": "soblazn",
       "images": {
-        "whole": "./assets/webp/cakes/soblazn-whole.webp"
+        "whole": "./assets/webp/cakes/soblazn-whole.webp",
+        "cut": "./assets/webp/cakes/soblazn-cut.webp"
       },
       "sources": [
         {
           "file": "assets\\new cakes\\соблазн-общий.jpg",
           "view": "whole",
+          "origin": "new"
+        },
+        {
+          "file": "assets\\new cakes2\\соблазн_разрез.png",
+          "view": "cut",
           "origin": "new"
         }
       ],
@@ -702,8 +734,8 @@
       "title": "Трюфельный",
       "section": "homemade",
       "biscuit": null,
-      "description": "Насыщенный шоколадный вкус с трюфельной начинкой и бархатистым кремом.",
-      "desc_source": "placeholder"
+      "description": "Тонкий шоколадный бисквит на сгущённом молоке в сочетании со сливочно-шоколадным муссом.",
+      "desc_source": "mom"
     },
     "fantaziya": {
       "slug": "fantaziya",
@@ -919,12 +951,101 @@
       "description": "Бисквитный торт премиального уровня с изысканным кремом и декором.",
       "desc_source": "placeholder"
     },
+    "gurme": {
+      "slug": "gurme",
+      "images": {
+        "whole": "./assets/webp/cakes/gurme-whole.webp",
+        "cut": "./assets/webp/cakes/gurme-cut.webp"
+      },
+      "sources": [
+        {
+          "file": "assets\\new cakes2\\гурмэ_большой.jpg",
+          "view": "whole",
+          "origin": "new"
+        },
+        {
+          "file": "assets\\new cakes2\\гурмэ_разрез.jpg",
+          "view": "cut",
+          "origin": "new"
+        }
+      ],
+      "title": "Гурмэ",
+      "section": "other",
+      "biscuit": null,
+      "description": "Шоколадный праздничный торт с цветочным декором.",
+      "desc_source": "pending"
+    },
+    "k-chayu": {
+      "slug": "k-chayu",
+      "images": {
+        "whole": "./assets/webp/cakes/k-chayu-whole.webp"
+      },
+      "sources": [
+        {
+          "file": "assets\\new cakes2\\к_чаю_общий.jpg",
+          "view": "whole",
+          "origin": "new"
+        }
+      ],
+      "title": "К чаю",
+      "section": "classic",
+      "biscuit": null,
+      "description": "Классический шоколадный бисквит в сочетании с ванильно-сливочным кремом.",
+      "desc_source": "mom"
+    },
+    "karmen": {
+      "slug": "karmen",
+      "images": {
+        "whole": "./assets/webp/cakes/karmen-whole.webp"
+      },
+      "sources": [
+        {
+          "file": "assets\\new cakes2\\кармен_общий.jpg",
+          "view": "whole",
+          "origin": "new"
+        }
+      ],
+      "title": "Кармен",
+      "section": "classic",
+      "biscuit": null,
+      "description": "Классический шоколадный бисквит в сочетании с шоколадно-сливочным кремом.",
+      "desc_source": "mom"
+    },
+    "klubnichka": {
+      "slug": "klubnichka",
+      "images": {
+        "whole": "./assets/webp/cakes/klubnichka-whole.webp",
+        "cut": "./assets/webp/cakes/klubnichka-cut.webp"
+      },
+      "sources": [
+        {
+          "file": "assets\\new cakes2\\клубничка_общий.png",
+          "view": "whole",
+          "origin": "new"
+        },
+        {
+          "file": "assets\\new cakes2\\клубничка_разрез.jpg",
+          "view": "cut",
+          "origin": "new"
+        }
+      ],
+      "title": "Клубничка",
+      "section": "classic",
+      "biscuit": null,
+      "description": "Классический белый бисквит прослоен ванильно-сливочным кремом.",
+      "desc_source": "mom"
+    },
     "klubnichnoe-chudo": {
       "slug": "klubnichnoe-chudo",
       "images": {
         "whole": "./assets/webp/cakes/klubnichnoe-chudo-whole.webp"
       },
       "sources": [
+        {
+          "file": "assets\\new cakes2\\клубничное_чудо_новый.png",
+          "view": "whole",
+          "origin": "new"
+        },
         {
           "file": "assets\\new cakes2\\клубничное_чудо_общий.jpg",
           "view": "whole",
@@ -935,6 +1056,30 @@
       "section": "homemade",
       "biscuit": "g",
       "description": "Слои масляного бисквита в сочетании со взбитыми сливками с клубничным вкусом.",
+      "desc_source": "mom"
+    },
+    "korolevskiy": {
+      "slug": "korolevskiy",
+      "images": {
+        "whole": "./assets/webp/cakes/korolevskiy-whole.webp",
+        "cut": "./assets/webp/cakes/korolevskiy-cut.webp"
+      },
+      "sources": [
+        {
+          "file": "assets\\new cakes2\\королевский_общий.jpg",
+          "view": "whole",
+          "origin": "new"
+        },
+        {
+          "file": "assets\\new cakes2\\королевский_разрез.png",
+          "view": "cut",
+          "origin": "new"
+        }
+      ],
+      "title": "Королевский",
+      "section": "classic",
+      "biscuit": null,
+      "description": "Классический белый бисквит прослоен взбитыми сливками с кусочками фруктов и грецким орехом.",
       "desc_source": "mom"
     },
     "krasnyy-barhat": {
@@ -960,6 +1105,120 @@
       "biscuit": null,
       "description": "Бисквит «Красный бархат» со сливочно-сырным кремом.",
       "desc_source": "pending"
+    },
+    "krem-bryule": {
+      "slug": "krem-bryule",
+      "images": {
+        "whole": "./assets/webp/cakes/krem-bryule-whole.webp",
+        "cut": "./assets/webp/cakes/krem-bryule-cut.webp"
+      },
+      "sources": [
+        {
+          "file": "assets\\new cakes2\\крем_брюле_общий.jpg",
+          "view": "whole",
+          "origin": "new"
+        },
+        {
+          "file": "assets\\new cakes2\\крем_брюле_разрез.jpg",
+          "view": "cut",
+          "origin": "new"
+        }
+      ],
+      "title": "Крем-брюле",
+      "section": "classic",
+      "biscuit": null,
+      "description": "Классический белый бисквит пропитан сахарным сиропом, прослоен сливочным кремом на основе варёного сгущённого молока.",
+      "desc_source": "mom"
+    },
+    "malibu": {
+      "slug": "malibu",
+      "images": {
+        "whole": "./assets/webp/cakes/malibu-whole.webp",
+        "cut": "./assets/webp/cakes/malibu-cut.webp"
+      },
+      "sources": [
+        {
+          "file": "assets\\new cakes2\\малибу_общий.jpg",
+          "view": "whole",
+          "origin": "new"
+        },
+        {
+          "file": "assets\\new cakes2\\малибу_разрез.jpg",
+          "view": "cut",
+          "origin": "new"
+        }
+      ],
+      "title": "Малибу",
+      "section": "classic",
+      "biscuit": null,
+      "description": "Слои классического белого бисквита на основе варёного сгущённого молока с добавлением арахиса прослоены сливочным кремом с варёным сгущённым молоком и шоколадной крошкой.",
+      "desc_source": "mom"
+    },
+    "maestro": {
+      "slug": "maestro",
+      "images": {
+        "whole": "./assets/webp/cakes/maestro-whole.webp"
+      },
+      "sources": [
+        {
+          "file": "assets\\new cakes2\\маэстро_общий.png",
+          "view": "whole",
+          "origin": "new"
+        }
+      ],
+      "title": "Маэстро",
+      "section": "homemade",
+      "biscuit": "b",
+      "description": "Бисквит на сметане.",
+      "desc_source": "pending"
+    },
+    "molochnaya-devochka": {
+      "slug": "molochnaya-devochka",
+      "images": {
+        "whole": "./assets/webp/cakes/molochnaya-devochka-whole.webp",
+        "cut": "./assets/webp/cakes/molochnaya-devochka-cut.webp"
+      },
+      "sources": [
+        {
+          "file": "assets\\new cakes2\\молочная_девочка_общий.png",
+          "view": "whole",
+          "origin": "new"
+        },
+        {
+          "file": "assets\\new cakes2\\молочная_девочка_разрез.jpg",
+          "view": "cut",
+          "origin": "new"
+        }
+      ],
+      "title": "Молочная девочка",
+      "section": "homemade",
+      "biscuit": "v",
+      "description": "Слои белого бисквита на основе сгущённого молока прослоены взбитыми сливками с добавлением сливочно-сырного крема.",
+      "desc_source": "mom"
+    },
+    "nezhnost": {
+      "slug": "nezhnost",
+      "images": {
+        "whole": "./assets/webp/cakes/nezhnost-whole.webp",
+        "cut": "./assets/webp/cakes/nezhnost-cut.webp"
+      },
+      "sources": [
+        {
+          "file": "assets\\new cakes2\\нежность_общий.jpg",
+          "view": "whole",
+          "origin": "new"
+        },
+        {
+          "file": "assets\\new cakes2\\нежность_разрез.png",
+          "view": "cut",
+          "origin": "new"
+        }
+      ],
+      "title": "Нежность",
+      "section": "classic",
+      "biscuit": null,
+      "description": "Классический белый бисквит пропитан сахарным сиропом в сочетании с ванильно-сливочным кремом.",
+      "desc_source": "mom"
     },
     "grafskie-razvaliny": {
       "slug": "grafskie-razvaliny",
@@ -989,6 +1248,11 @@
           "file": "assets\\new cakes2\\пирожное_кольцо_заварное.jpg",
           "view": "whole",
           "origin": "new"
+        },
+        {
+          "file": "assets\\catalog-source\\kolco-zavarnoe-whole.png",
+          "view": "whole",
+          "origin": "new"
         }
       ],
       "title": "Кольцо заварное",
@@ -1000,12 +1264,35 @@
     "korzinochka": {
       "slug": "korzinochka",
       "images": {
-        "whole": "./assets/webp/cakes/korzinochka-whole.webp"
+        "whole": "./assets/webp/cakes/korzinochka-whole.webp",
+        "klubnika": "./assets/webp/cakes/korzinochka-klubnika.webp",
+        "malina": "./assets/webp/cakes/korzinochka-malina.webp",
+        "vishnya": "./assets/webp/cakes/korzinochka-vishnya.webp"
       },
       "sources": [
         {
           "file": "assets\\new cakes2\\Пирожное_корзиночка.jpg",
           "view": "whole",
+          "origin": "new"
+        },
+        {
+          "file": "assets\\catalog-source\\korzinochka-klubnika.png",
+          "view": "klubnika",
+          "origin": "new"
+        },
+        {
+          "file": "assets\\catalog-source\\korzinochka-kokos.png",
+          "view": "whole",
+          "origin": "new"
+        },
+        {
+          "file": "assets\\catalog-source\\korzinochka-malina.png",
+          "view": "malina",
+          "origin": "new"
+        },
+        {
+          "file": "assets\\catalog-source\\korzinochka-vishnya.png",
+          "view": "vishnya",
           "origin": "new"
         }
       ],
@@ -1079,6 +1366,11 @@
           "file": "assets\\new cakes2\\полет_премимум_общий.jpg",
           "view": "whole",
           "origin": "new"
+        },
+        {
+          "file": "assets\\catalog-source\\polet-premium-whole.png",
+          "view": "whole",
+          "origin": "new"
         }
       ],
       "title": "Полёт-Премиум",
@@ -1096,6 +1388,11 @@
       "sources": [
         {
           "file": "assets\\new cakes2\\полет_с_варенным_сгущенным_молоком_общий_1.0кг.jpg",
+          "view": "cut",
+          "origin": "new"
+        },
+        {
+          "file": "assets\\catalog-source\\polet-varenka-cut.png",
           "view": "cut",
           "origin": "new"
         },
@@ -1121,6 +1418,11 @@
           "file": "assets\\new cakes2\\полет_с_кедровым_орехом_общий.jpg",
           "view": "whole",
           "origin": "new"
+        },
+        {
+          "file": "assets\\catalog-source\\polet-kedrovyy-whole.png",
+          "view": "whole",
+          "origin": "new"
         }
       ],
       "title": "Полёт с кедровым орехом",
@@ -1142,6 +1444,11 @@
           "origin": "new"
         },
         {
+          "file": "assets\\catalog-source\\polet-slivochnyy-cut.png",
+          "view": "cut",
+          "origin": "new"
+        },
+        {
           "file": "assets\\catalog-source\\polet-slivochnyy.jpg",
           "view": "whole",
           "origin": "new"
@@ -1152,6 +1459,72 @@
       "biscuit": null,
       "description": "Воздушно-ореховое безе со сливочным кремом.",
       "desc_source": "pending"
+    },
+    "rafaello": {
+      "slug": "rafaello",
+      "images": {
+        "whole": "./assets/webp/cakes/rafaello-whole.webp",
+        "cut": "./assets/webp/cakes/rafaello-cut.webp"
+      },
+      "sources": [
+        {
+          "file": "assets\\new cakes2\\рафаэлло_общий.jpg",
+          "view": "whole",
+          "origin": "new"
+        },
+        {
+          "file": "assets\\new cakes2\\рафаэлло_разрез.png",
+          "view": "cut",
+          "origin": "new"
+        }
+      ],
+      "title": "Рафаэлло",
+      "section": "classic",
+      "biscuit": null,
+      "description": "Классический белый бисквит пропитан сиропом «Миндаль», прослоен взбитыми сливками с варёным сгущённым молоком. Оформлен кокосовой стружкой и вафельными шариками.",
+      "desc_source": "mom"
+    },
+    "rosinka": {
+      "slug": "rosinka",
+      "images": {
+        "whole": "./assets/webp/cakes/rosinka-whole.webp"
+      },
+      "sources": [
+        {
+          "file": "assets\\new cakes2\\росинка_общий.png",
+          "view": "whole",
+          "origin": "new"
+        }
+      ],
+      "title": "Росинка",
+      "section": "homemade",
+      "biscuit": "a",
+      "description": "Слои белого бисквита на сметане и сгущённом молоке с добавлением грецкого ореха прослоены сливочно-йогуртовым кремом.",
+      "desc_source": "mom"
+    },
+    "sever": {
+      "slug": "sever",
+      "images": {
+        "whole": "./assets/webp/cakes/sever-whole.webp",
+        "cut": "./assets/webp/cakes/sever-cut.webp"
+      },
+      "sources": [
+        {
+          "file": "assets\\new cakes2\\север_общий.jpg",
+          "view": "whole",
+          "origin": "new"
+        },
+        {
+          "file": "assets\\new cakes2\\север_разрез.jpg",
+          "view": "cut",
+          "origin": "new"
+        }
+      ],
+      "title": "Север",
+      "section": "classic",
+      "biscuit": null,
+      "description": "Классический белый бисквит пропитан сиропом с десертным вином, прослоен фруктовым повидлом. Оформлен белковым кремом.",
+      "desc_source": "mom"
     },
     "slavutich": {
       "slug": "slavutich",
@@ -1189,6 +1562,30 @@
       "description": "Ванильно-сливочное суфле, тонкий классический бисквит и шоколадная глазурь.",
       "desc_source": "mom"
     },
+    "flirt": {
+      "slug": "flirt",
+      "images": {
+        "whole": "./assets/webp/cakes/flirt-whole.webp",
+        "cut": "./assets/webp/cakes/flirt-cut.webp"
+      },
+      "sources": [
+        {
+          "file": "assets\\new cakes2\\флирт_общий.jpg",
+          "view": "whole",
+          "origin": "new"
+        },
+        {
+          "file": "assets\\new cakes2\\флирт_разрез.png",
+          "view": "cut",
+          "origin": "new"
+        }
+      ],
+      "title": "Флирт",
+      "section": "classic",
+      "biscuit": null,
+      "description": "Классический белый бисквит прослоен взбитыми сливками. Оформлен кокосовой стружкой.",
+      "desc_source": "mom"
+    },
     "tsarskiy-bananovyy": {
       "slug": "tsarskiy-bananovyy",
       "images": {
@@ -1213,6 +1610,69 @@
       "description": "Царский торт с банановой начинкой.",
       "desc_source": "pending"
     },
+    "buket": {
+      "slug": "buket",
+      "images": {
+        "whole": "./assets/webp/cakes/buket-whole.webp",
+        "cut": "./assets/webp/cakes/buket-cut.webp"
+      },
+      "sources": [
+        {
+          "file": "assets\\new cakes2\\цветы_новый.jpg",
+          "view": "whole",
+          "origin": "new"
+        },
+        {
+          "file": "assets\\new cakes2\\цветы_разрез.png",
+          "view": "cut",
+          "origin": "new"
+        },
+        {
+          "file": "assets\\catalog-source\\buket-cut.png",
+          "view": "cut",
+          "origin": "new"
+        },
+        {
+          "file": "assets\\catalog-source\\buket-whole.png",
+          "view": "whole",
+          "origin": "new"
+        }
+      ],
+      "title": "Букет",
+      "section": "other",
+      "biscuit": null,
+      "description": "Классический бисквит прослоен взбитыми сливками и фруктовым конфитюром со вкусом йогурта.",
+      "desc_source": "mom"
+    },
+    "tsvety": {
+      "slug": "tsvety",
+      "images": {
+        "whole": "./assets/webp/cakes/tsvety-whole.webp",
+        "cut": "./assets/webp/cakes/tsvety-cut.webp"
+      },
+      "sources": [
+        {
+          "file": "assets\\new cakes2\\цветы_общий.jpg",
+          "view": "whole",
+          "origin": "new"
+        },
+        {
+          "file": "assets\\catalog-source\\tsvety-cut.png",
+          "view": "cut",
+          "origin": "new"
+        },
+        {
+          "file": "assets\\catalog-source\\tsvety-whole.png",
+          "view": "whole",
+          "origin": "new"
+        }
+      ],
+      "title": "Цветы",
+      "section": "homemade",
+      "biscuit": null,
+      "description": "Классический белый бисквит в сочетании с яблочным повидлом и взбитыми сливками.",
+      "desc_source": "mom"
+    },
     "chernosliv-v-shokolade": {
       "slug": "chernosliv-v-shokolade",
       "images": {
@@ -1230,6 +1690,24 @@
       "biscuit": "a",
       "description": "Бисквит на сметане и сгущённом молоке.",
       "desc_source": "pending"
+    },
+    "shanhay": {
+      "slug": "shanhay",
+      "images": {
+        "whole": "./assets/webp/cakes/shanhay-whole.webp"
+      },
+      "sources": [
+        {
+          "file": "assets\\new cakes2\\шанхай_общий.jpg",
+          "view": "whole",
+          "origin": "new"
+        }
+      ],
+      "title": "Шанхай",
+      "section": "homemade",
+      "biscuit": "a",
+      "description": "Слои шоколадного бисквита на сметане и сгущённом молоке в сочетании со взбитыми сливками с апельсиновым джемом.",
+      "desc_source": "mom"
     },
     "elbrus": {
       "slug": "elbrus",
@@ -1249,6 +1727,30 @@
       "description": "Бисквитный торт со сливочным кремом и воздушным безе.",
       "desc_source": "pending"
     },
+    "eskimo": {
+      "slug": "eskimo",
+      "images": {
+        "whole": "./assets/webp/cakes/eskimo-whole.webp",
+        "cut": "./assets/webp/cakes/eskimo-cut.webp"
+      },
+      "sources": [
+        {
+          "file": "assets\\new cakes2\\эскимо_общий.png",
+          "view": "whole",
+          "origin": "new"
+        },
+        {
+          "file": "assets\\new cakes2\\эскимо_разрез.png",
+          "view": "cut",
+          "origin": "new"
+        }
+      ],
+      "title": "Эскимо",
+      "section": "homemade",
+      "biscuit": "g",
+      "description": "Слои масляного бисквита с ванильным суфле в сочетании со взбитыми сливками. Оформлен шоколадной глазурью.",
+      "desc_source": "mom"
+    },
     "kartoshka": {
       "slug": "kartoshka",
       "images": {
@@ -1264,7 +1766,31 @@
       "title": "Картошка",
       "section": "pastries",
       "biscuit": null,
-      "description": "Пирожное из шоколадной бисквитной крошки с кремом.",
+      "description": "Пирожное из бисквитной крошки, смешанной с какао и ванильно-сливочным кремом.",
+      "desc_source": "mom"
+    },
+    "kedrovyy-grilyazh": {
+      "slug": "kedrovyy-grilyazh",
+      "images": {
+        "cut": "./assets/webp/cakes/kedrovyy-grilyazh-cut.webp",
+        "whole": "./assets/webp/cakes/kedrovyy-grilyazh-whole.webp"
+      },
+      "sources": [
+        {
+          "file": "assets\\catalog-source\\kedrovyy-grilyazh-cut.png",
+          "view": "cut",
+          "origin": "new"
+        },
+        {
+          "file": "assets\\catalog-source\\kedrovyy-grilyazh-whole.png",
+          "view": "whole",
+          "origin": "new"
+        }
+      ],
+      "title": "Кедровый грильяж",
+      "section": "candies",
+      "biscuit": null,
+      "description": "Ядро кедрового ореха с мёдом в шоколадной глазури.",
       "desc_source": "mom"
     },
     "kievskiy": {
@@ -1325,6 +1851,24 @@
       "section": "other",
       "biscuit": null,
       "description": "Классический бисквит прослоен взбитыми сливками и вишнёвым конфитюром.",
+      "desc_source": "mom"
+    },
+    "korzinochka-chernika": {
+      "slug": "korzinochka-chernika",
+      "images": {
+        "whole": "./assets/webp/cakes/korzinochka-chernika-whole.webp"
+      },
+      "sources": [
+        {
+          "file": "assets\\catalog-source\\korzinochka-chernika.png",
+          "view": "whole",
+          "origin": "new"
+        }
+      ],
+      "title": "Корзиночка с черничным повидлом",
+      "section": "pastries",
+      "biscuit": null,
+      "description": "Корзиночка из песочного теста, наполнена черничным повидлом, украшена белковым кремом и лепестками арахиса.",
       "desc_source": "mom"
     },
     "mishutka": {
@@ -1397,6 +1941,24 @@
       "section": "pastries",
       "biscuit": null,
       "description": "Тонкие слои слоёного теста в сочетании с белковым кремом.",
+      "desc_source": "mom"
+    },
+    "podarochnyy": {
+      "slug": "podarochnyy",
+      "images": {
+        "whole": "./assets/webp/cakes/podarochnyy-whole.webp"
+      },
+      "sources": [
+        {
+          "file": "assets\\catalog-source\\podarochnyy-whole.png",
+          "view": "whole",
+          "origin": "new"
+        }
+      ],
+      "title": "Подарочный",
+      "section": "classic",
+      "biscuit": null,
+      "description": "Классический белый бисквит прослоен сливочным кремом на основе варёного сгущённого молока. Оформлен жареным арахисом.",
       "desc_source": "mom"
     },
     "podsolnukh": {
@@ -1492,9 +2054,15 @@
     "shu": {
       "slug": "shu",
       "images": {
+        "cut": "./assets/webp/cakes/shu-cut.webp",
         "whole": "./assets/webp/cakes/shu-whole.webp"
       },
       "sources": [
+        {
+          "file": "assets\\catalog-source\\shu-cut.png",
+          "view": "cut",
+          "origin": "new"
+        },
         {
           "file": "assets\\catalog-source\\shu-whole.png",
           "view": "whole",
@@ -1530,6 +2098,24 @@
       "biscuit": null,
       "description": "Ажурные блинчики прослоены взбитыми сливками со вкусом клубники.",
       "desc_source": "pending"
+    },
+    "yozhik": {
+      "slug": "yozhik",
+      "images": {
+        "whole": "./assets/webp/cakes/yozhik-whole.webp"
+      },
+      "sources": [
+        {
+          "file": "assets\\catalog-source\\yozhik-whole.png",
+          "view": "whole",
+          "origin": "new"
+        }
+      ],
+      "title": "Ёжик",
+      "section": "classic",
+      "biscuit": null,
+      "description": "Бисквитная крошка с добавлением какао и ванильно-сливочного крема.",
+      "desc_source": "mom"
     },
     "zabaykalskaya-ptichka-konfety": {
       "slug": "zabaykalskaya-ptichka-konfety",
@@ -1758,6 +2344,37 @@
       }
     ],
     "other": [
+      {
+        "title": "Букет",
+        "slug": "buket",
+        "description": "Классический бисквит прослоен взбитыми сливками и фруктовым конфитюром со вкусом йогурта.",
+        "weights": [
+          {
+            "label": "0,8 кг",
+            "price": "1 050 ₽"
+          }
+        ],
+        "hasWhole": true,
+        "hasCut": true
+      },
+      {
+        "title": "Гурмэ",
+        "slug": "gurme",
+        "description": "Шоколадный праздничный торт с цветочным декором.",
+        "weights": [
+          {
+            "label": "1 кг",
+            "price": "1 240 ₽"
+          },
+          {
+            "label": "1,5 кг",
+            "price": "1 810 ₽"
+          }
+        ],
+        "hasWhole": true,
+        "hasCut": true,
+        "note": "Ждём полное описание от мамы."
+      },
       {
         "title": "Элитный",
         "slug": "elitnyy",
@@ -2014,7 +2631,7 @@
           }
         ],
         "hasWhole": true,
-        "hasCut": false
+        "hasCut": true
       },
       {
         "title": "Нежность",
@@ -2026,8 +2643,8 @@
             "price": "905 ₽"
           }
         ],
-        "hasWhole": false,
-        "hasCut": false
+        "hasWhole": true,
+        "hasCut": true
       },
       {
         "title": "Рафаэлло",
@@ -2039,8 +2656,8 @@
             "price": "970 ₽"
           }
         ],
-        "hasWhole": false,
-        "hasCut": false
+        "hasWhole": true,
+        "hasCut": true
       },
       {
         "title": "Каприз",
@@ -2069,19 +2686,6 @@
         "hasCut": true
       },
       {
-        "title": "Цветы",
-        "slug": "tsvety",
-        "description": "Классический белый бисквит в сочетании с яблочным повидлом и взбитыми сливками.",
-        "weights": [
-          {
-            "label": "0,8 кг",
-            "price": "1 085 ₽"
-          }
-        ],
-        "hasWhole": false,
-        "hasCut": false
-      },
-      {
         "title": "Крем-брюле",
         "slug": "krem-bryule",
         "description": "Классический белый бисквит пропитан сахарным сиропом, прослоен сливочным кремом на основе варёного сгущённого молока.",
@@ -2091,8 +2695,8 @@
             "price": "925 ₽"
           }
         ],
-        "hasWhole": false,
-        "hasCut": false
+        "hasWhole": true,
+        "hasCut": true
       },
       {
         "title": "Клубничка",
@@ -2104,8 +2708,8 @@
             "price": "1 145 ₽"
           }
         ],
-        "hasWhole": false,
-        "hasCut": false
+        "hasWhole": true,
+        "hasCut": true
       },
       {
         "title": "Север",
@@ -2117,8 +2721,8 @@
             "price": "820 ₽"
           }
         ],
-        "hasWhole": false,
-        "hasCut": false
+        "hasWhole": true,
+        "hasCut": true
       },
       {
         "title": "Флирт",
@@ -2130,8 +2734,8 @@
             "price": "855 ₽"
           }
         ],
-        "hasWhole": false,
-        "hasCut": false
+        "hasWhole": true,
+        "hasCut": true
       },
       {
         "title": "К чаю",
@@ -2143,7 +2747,7 @@
             "price": "915 ₽"
           }
         ],
-        "hasWhole": false,
+        "hasWhole": true,
         "hasCut": false
       },
       {
@@ -2156,7 +2760,7 @@
             "price": "580 ₽"
           }
         ],
-        "hasWhole": false,
+        "hasWhole": true,
         "hasCut": false
       },
       {
@@ -2169,8 +2773,21 @@
             "price": "925 ₽"
           }
         ],
-        "hasWhole": false,
+        "hasWhole": true,
         "hasCut": false
+      },
+      {
+        "title": "Малибу",
+        "slug": "malibu",
+        "description": "Слои классического белого бисквита на основе варёного сгущённого молока с добавлением арахиса прослоены сливочным кремом с варёным сгущённым молоком и шоколадной крошкой.",
+        "weights": [
+          {
+            "label": "0,9 кг",
+            "price": "1 115 ₽"
+          }
+        ],
+        "hasWhole": true,
+        "hasCut": true
       },
       {
         "title": "Шоколадно-ореховый",
@@ -2195,7 +2812,7 @@
             "price": "1 085 ₽"
           }
         ],
-        "hasWhole": false,
+        "hasWhole": true,
         "hasCut": false
       },
       {
@@ -2303,8 +2920,8 @@
             "price": "1 030 ₽"
           }
         ],
-        "hasWhole": false,
-        "hasCut": false
+        "hasWhole": true,
+        "hasCut": true
       },
       {
         "title": "Наполеон",
@@ -2322,7 +2939,7 @@
       {
         "title": "Шоколадно-ореховый",
         "slug": "snikers",
-        "description": "Шоколадный торт с карамелью, арахисом и нежным кремом.",
+        "description": "Классический бисквит на варёном сгущённом молоке прослоен взбитыми сливками с варёным сгущённым молоком, арахисом и солёной карамелью.",
         "weights": [
           {
             "label": "1 кг",
@@ -2404,7 +3021,7 @@
             "price": "570 ₽"
           }
         ],
-        "hasWhole": false,
+        "hasWhole": true,
         "hasCut": false
       },
       {
@@ -2430,9 +3047,8 @@
             "price": "1 075 ₽"
           }
         ],
-        "hasWhole": false,
-        "hasCut": false,
-        "note": "Новое оформление, фото на следующей неделе."
+        "hasWhole": true,
+        "hasCut": false
       },
       {
         "title": "Тирамису",
@@ -2534,6 +3150,20 @@
         "note": "Ждём полное описание мамы."
       },
       {
+        "title": "Маэстро",
+        "slug": "maestro",
+        "description": "Бисквит на сметане.",
+        "weights": [
+          {
+            "label": "1 кг",
+            "price": "1 935 ₽"
+          }
+        ],
+        "hasWhole": true,
+        "hasCut": false,
+        "note": "Ждём полное описание от мамы."
+      },
+      {
         "title": "Чародейка",
         "slug": "charodeyka",
         "description": "Слои белого бисквита на сметане прослоены сливочным кремом. Оформлен кокосовой стружкой и гелем.",
@@ -2598,8 +3228,8 @@
             "price": "1 785 ₽"
           }
         ],
-        "hasWhole": false,
-        "hasCut": false
+        "hasWhole": true,
+        "hasCut": true
       },
       {
         "title": "Три желания",
@@ -2654,8 +3284,8 @@
             "price": "1 240 ₽"
           }
         ],
-        "hasWhole": false,
-        "hasCut": false
+        "hasWhole": true,
+        "hasCut": true
       },
       {
         "title": "Изобилие",
@@ -2675,6 +3305,19 @@
         "hasCut": true
       },
       {
+        "title": "Цветы",
+        "slug": "tsvety",
+        "description": "Классический белый бисквит в сочетании с яблочным повидлом и взбитыми сливками.",
+        "weights": [
+          {
+            "label": "0,8 кг",
+            "price": "1 085 ₽"
+          }
+        ],
+        "hasWhole": true,
+        "hasCut": true
+      },
+      {
         "title": "Соблазн",
         "slug": "soblazn",
         "description": "Изысканный фирменный торт с насыщенным вкусом и элегантным оформлением.",
@@ -2685,12 +3328,12 @@
           }
         ],
         "hasWhole": true,
-        "hasCut": false
+        "hasCut": true
       },
       {
         "title": "Трюфельный",
         "slug": "tryufelnyy",
-        "description": "Насыщенный шоколадный вкус с трюфельной начинкой и бархатистым кремом.",
+        "description": "Тонкий шоколадный бисквит на сгущённом молоке в сочетании со сливочно-шоколадным муссом.",
         "weights": [
           {
             "label": "0,8 кг",
@@ -2780,6 +3423,33 @@
           }
         ],
         "hasWhole": true,
+        "hasCut": false,
+        "photos": [
+          {
+            "src": "./assets/webp/cakes/korzinochka-klubnika.webp",
+            "label": "Клубника"
+          },
+          {
+            "src": "./assets/webp/cakes/korzinochka-vishnya.webp",
+            "label": "Вишня"
+          },
+          {
+            "src": "./assets/webp/cakes/korzinochka-malina.webp",
+            "label": "Малина"
+          }
+        ]
+      },
+      {
+        "title": "Корзиночка с черничным повидлом",
+        "slug": "korzinochka-chernika",
+        "description": "Корзиночка из песочного теста, наполнена черничным повидлом, украшена белковым кремом и лепестками арахиса.",
+        "weights": [
+          {
+            "label": "160 гр",
+            "price": "265 ₽"
+          }
+        ],
+        "hasWhole": true,
         "hasCut": false
       },
       {
@@ -2862,12 +3532,12 @@
           }
         ],
         "hasWhole": true,
-        "hasCut": false
+        "hasCut": true
       },
       {
         "title": "Картошка",
         "slug": "kartoshka",
-        "description": "Пирожное из шоколадной бисквитной крошки с кремом.",
+        "description": "Пирожное из бисквитной крошки, смешанной с какао и ванильно-сливочным кремом.",
         "weights": [
           {
             "label": "0,42 кг / уп.",
@@ -2952,6 +3622,19 @@
         ],
         "hasWhole": false,
         "hasCut": true
+      },
+      {
+        "title": "Кедровый грильяж",
+        "slug": "kedrovyy-grilyazh",
+        "description": "Ядро кедрового ореха с мёдом в шоколадной глазури.",
+        "weights": [
+          {
+            "label": "190 г",
+            "price": "950 ₽"
+          }
+        ],
+        "hasWhole": true,
+        "hasCut": true
       }
     ],
     "cookies": []
@@ -2959,6 +3642,7 @@
   "unmapped_sources": [
     "assets\\new cakes2\\desktop_hero.jpg",
     "assets\\new cakes2\\mobile_hero.jpg",
+    "assets\\new cakes2\\гурмэ_малый.jpg",
     "assets\\new cakes2\\полет_с_варенным_сгущенным_молоком_общий_0.5.jpg",
     "assets\\new cakes2\\полет_со_сливочным_кремом_0.5.jpg"
   ]

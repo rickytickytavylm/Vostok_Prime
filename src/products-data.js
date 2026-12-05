@@ -174,6 +174,19 @@ window.PRODUCTS_DATA = {
     ],
     "other": [
       {
+        "title": "Букет",
+        "slug": "buket",
+        "description": "Классический бисквит прослоен взбитыми сливками и фруктовым конфитюром со вкусом йогурта.",
+        "weights": [
+          {
+            "label": "0,8 кг",
+            "price": "1 050 ₽"
+          }
+        ],
+        "hasWhole": true,
+        "hasCut": true
+      },
+      {
         "title": "Гурмэ",
         "slug": "gurme",
         "description": "Шоколадный праздничный торт с цветочным декором.",
@@ -188,20 +201,8 @@ window.PRODUCTS_DATA = {
           }
         ],
         "hasWhole": true,
-        "hasCut": true
-      },
-      {
-        "title": "Букет",
-        "slug": "buket",
-        "description": "Классический бисквит прослоен взбитыми сливками и фруктовым конфитюром со вкусом йогурта.",
-        "weights": [
-          {
-            "label": "0,8 кг",
-            "price": "1 050 ₽"
-          }
-        ],
-        "hasWhole": true,
-        "hasCut": true
+        "hasCut": true,
+        "note": "Ждём полное описание от мамы."
       },
       {
         "title": "Элитный",
@@ -462,6 +463,32 @@ window.PRODUCTS_DATA = {
         "hasCut": true
       },
       {
+        "title": "Нежность",
+        "slug": "nezhnost",
+        "description": "Классический белый бисквит пропитан сахарным сиропом в сочетании с ванильно-сливочным кремом.",
+        "weights": [
+          {
+            "label": "0,8 кг",
+            "price": "905 ₽"
+          }
+        ],
+        "hasWhole": true,
+        "hasCut": true
+      },
+      {
+        "title": "Рафаэлло",
+        "slug": "rafaello",
+        "description": "Классический белый бисквит пропитан сиропом «Миндаль», прослоен взбитыми сливками с варёным сгущённым молоком. Оформлен кокосовой стружкой и вафельными шариками.",
+        "weights": [
+          {
+            "label": "0,8 кг",
+            "price": "970 ₽"
+          }
+        ],
+        "hasWhole": true,
+        "hasCut": true
+      },
+      {
         "title": "Каприз",
         "slug": "kapriz",
         "description": "Классический белый бисквит прослоен взбитыми сливками с клубничным вкусом. Оформлен воздушным рисом.",
@@ -486,6 +513,123 @@ window.PRODUCTS_DATA = {
         ],
         "hasWhole": true,
         "hasCut": true
+      },
+      {
+        "title": "Крем-брюле",
+        "slug": "krem-bryule",
+        "description": "Классический белый бисквит пропитан сахарным сиропом, прослоен сливочным кремом на основе варёного сгущённого молока.",
+        "weights": [
+          {
+            "label": "0,8 кг",
+            "price": "925 ₽"
+          }
+        ],
+        "hasWhole": true,
+        "hasCut": true
+      },
+      {
+        "title": "Клубничка",
+        "slug": "klubnichka",
+        "description": "Классический белый бисквит прослоен ванильно-сливочным кремом.",
+        "weights": [
+          {
+            "label": "1 кг",
+            "price": "1 145 ₽"
+          }
+        ],
+        "hasWhole": true,
+        "hasCut": true
+      },
+      {
+        "title": "Север",
+        "slug": "sever",
+        "description": "Классический белый бисквит пропитан сиропом с десертным вином, прослоен фруктовым повидлом. Оформлен белковым кремом.",
+        "weights": [
+          {
+            "label": "0,8 кг",
+            "price": "820 ₽"
+          }
+        ],
+        "hasWhole": true,
+        "hasCut": true
+      },
+      {
+        "title": "Флирт",
+        "slug": "flirt",
+        "description": "Классический белый бисквит прослоен взбитыми сливками. Оформлен кокосовой стружкой.",
+        "weights": [
+          {
+            "label": "0,7 кг",
+            "price": "855 ₽"
+          }
+        ],
+        "hasWhole": true,
+        "hasCut": true
+      },
+      {
+        "title": "К чаю",
+        "slug": "k-chayu",
+        "description": "Классический шоколадный бисквит в сочетании с ванильно-сливочным кремом.",
+        "weights": [
+          {
+            "label": "0,8 кг",
+            "price": "915 ₽"
+          }
+        ],
+        "hasWhole": true,
+        "hasCut": false
+      },
+      {
+        "title": "Ёжик",
+        "slug": "yozhik",
+        "description": "Бисквитная крошка с добавлением какао и ванильно-сливочного крема.",
+        "weights": [
+          {
+            "label": "1 кг",
+            "price": "580 ₽"
+          }
+        ],
+        "hasWhole": true,
+        "hasCut": false
+      },
+      {
+        "title": "Кармен",
+        "slug": "karmen",
+        "description": "Классический шоколадный бисквит в сочетании с шоколадно-сливочным кремом.",
+        "weights": [
+          {
+            "label": "0,8 кг",
+            "price": "925 ₽"
+          }
+        ],
+        "hasWhole": true,
+        "hasCut": false
+      },
+      {
+        "title": "Малибу",
+        "slug": "malibu",
+        "description": "Слои классического белого бисквита на основе варёного сгущённого молока с добавлением арахиса прослоены сливочным кремом с варёным сгущённым молоком и шоколадной крошкой.",
+        "weights": [
+          {
+            "label": "0,9 кг",
+            "price": "1 115 ₽"
+          }
+        ],
+        "hasWhole": true,
+        "hasCut": true
+      },
+      {
+        "title": "Подарочный",
+        "slug": "podarochnyy",
+        "description": "Классический белый бисквит прослоен сливочным кремом на основе варёного сгущённого молока. Оформлен жареным арахисом.",
+        "weights": [
+          {
+            "label": "0,8 кг",
+            "price": "1 085 ₽"
+          }
+        ],
+        "hasWhole": true,
+        "hasCut": false
       },
       {
         "title": "Гороскоп",
@@ -570,97 +714,6 @@ window.PRODUCTS_DATA = {
         "hasCut": true
       },
       {
-        "title": "Шоколадно-ореховый",
-        "slug": "snikers",
-        "description": "Классический бисквит на варёном сгущённом молоке прослоен взбитыми сливками с варёным сгущённым молоком, арахисом и солёной карамелью.",
-        "weights": [
-          {
-            "label": "1 кг",
-            "price": "уточняйте"
-          }
-        ],
-        "hasWhole": true,
-        "hasCut": true
-      },
-      {
-        "title": "Подарочный",
-        "slug": "podarochnyy",
-        "description": "Классический белый бисквит прослоен сливочным кремом на основе варёного сгущённого молока. Оформлен жареным арахисом.",
-        "weights": [
-          {
-            "label": "0,8 кг",
-            "price": "1 085 ₽"
-          }
-        ],
-        "hasWhole": true,
-        "hasCut": false
-      },
-      {
-        "title": "Север",
-        "slug": "sever",
-        "description": "Классический белый бисквит пропитан сиропом с десертным вином, прослоен фруктовым повидлом. Оформлен белковым кремом.",
-        "weights": [
-          {
-            "label": "0,8 кг",
-            "price": "820 ₽"
-          }
-        ],
-        "hasWhole": true,
-        "hasCut": true
-      },
-      {
-        "title": "Рафаэлло",
-        "slug": "rafaello",
-        "description": "Классический белый бисквит пропитан сиропом «Миндаль», прослоен взбитыми сливками с варёным сгущённым молоком. Оформлен кокосовой стружкой и вафельными шариками.",
-        "weights": [
-          {
-            "label": "0,8 кг",
-            "price": "970 ₽"
-          }
-        ],
-        "hasWhole": true,
-        "hasCut": true
-      },
-      {
-        "title": "Нежность",
-        "slug": "nezhnost",
-        "description": "Классический белый бисквит пропитан сахарным сиропом в сочетании с ванильно-сливочным кремом.",
-        "weights": [
-          {
-            "label": "0,8 кг",
-            "price": "905 ₽"
-          }
-        ],
-        "hasWhole": true,
-        "hasCut": true
-      },
-      {
-        "title": "Флирт",
-        "slug": "flirt",
-        "description": "Классический белый бисквит прослоен взбитыми сливками. Оформлен кокосовой стружкой.",
-        "weights": [
-          {
-            "label": "0,7 кг",
-            "price": "855 ₽"
-          }
-        ],
-        "hasWhole": true,
-        "hasCut": true
-      },
-      {
-        "title": "Малибу",
-        "slug": "malibu",
-        "description": "Слои классического белого бисквита на основе варёного сгущённого молока с добавлением арахиса прослоены сливочным кремом с варёным сгущённым молоком и шоколадной крошкой.",
-        "weights": [
-          {
-            "label": "0,9 кг",
-            "price": "1 115 ₽"
-          }
-        ],
-        "hasWhole": true,
-        "hasCut": true
-      },
-      {
         "title": "Королевский",
         "slug": "korolevskiy",
         "description": "Классический белый бисквит прослоен взбитыми сливками с кусочками фруктов и грецким орехом.",
@@ -674,69 +727,17 @@ window.PRODUCTS_DATA = {
         "hasCut": true
       },
       {
-        "title": "Клубничка",
-        "slug": "klubnichka",
-        "description": "Классический белый бисквит прослоен ванильно-сливочным кремом.",
+        "title": "Шоколадно-ореховый",
+        "slug": "snikers",
+        "description": "Классический бисквит на варёном сгущённом молоке прослоен взбитыми сливками с варёным сгущённым молоком, арахисом и солёной карамелью.",
         "weights": [
           {
             "label": "1 кг",
-            "price": "1 145 ₽"
+            "price": "уточняйте"
           }
         ],
         "hasWhole": true,
         "hasCut": true
-      },
-      {
-        "title": "Крем-брюле",
-        "slug": "krem-bryule",
-        "description": "Классический белый бисквит пропитан сахарным сиропом, прослоен сливочным кремом на основе варёного сгущённого молока.",
-        "weights": [
-          {
-            "label": "0,8 кг",
-            "price": "925 ₽"
-          }
-        ],
-        "hasWhole": true,
-        "hasCut": true
-      },
-      {
-        "title": "Кармен",
-        "slug": "karmen",
-        "description": "Классический шоколадный бисквит в сочетании с шоколадно-сливочным кремом.",
-        "weights": [
-          {
-            "label": "0,8 кг",
-            "price": "925 ₽"
-          }
-        ],
-        "hasWhole": true,
-        "hasCut": false
-      },
-      {
-        "title": "К чаю",
-        "slug": "k-chayu",
-        "description": "Классический шоколадный бисквит в сочетании с ванильно-сливочным кремом.",
-        "weights": [
-          {
-            "label": "0,8 кг",
-            "price": "915 ₽"
-          }
-        ],
-        "hasWhole": true,
-        "hasCut": false
-      },
-      {
-        "title": "Ёжик",
-        "slug": "yozhik",
-        "description": "Бисквитная крошка с добавлением какао и ванильно-сливочного крема.",
-        "weights": [
-          {
-            "label": "1,0 кг",
-            "price": "580 ₽"
-          }
-        ],
-        "hasWhole": true,
-        "hasCut": false
       }
     ],
     "homemade": [
@@ -801,6 +802,19 @@ window.PRODUCTS_DATA = {
         "hasCut": true
       },
       {
+        "title": "Росинка",
+        "slug": "rosinka",
+        "description": "Слои белого бисквита на сметане и сгущённом молоке с добавлением грецкого ореха прослоены сливочно-йогуртовым кремом.",
+        "weights": [
+          {
+            "label": "0,45 кг",
+            "price": "570 ₽"
+          }
+        ],
+        "hasWhole": true,
+        "hasCut": false
+      },
+      {
         "title": "Земляничный десерт",
         "slug": "zemlenichnyy-desert",
         "description": "Белый бисквит на сметане и сгущённом молоке в сочетании со взбитыми сливками с земляничным вкусом.",
@@ -812,6 +826,19 @@ window.PRODUCTS_DATA = {
         ],
         "hasWhole": true,
         "hasCut": true
+      },
+      {
+        "title": "Шанхай",
+        "slug": "shanhay",
+        "description": "Слои шоколадного бисквита на сметане и сгущённом молоке в сочетании со взбитыми сливками с апельсиновым джемом.",
+        "weights": [
+          {
+            "label": "0,8 кг",
+            "price": "1 075 ₽"
+          }
+        ],
+        "hasWhole": true,
+        "hasCut": false
       },
       {
         "title": "Тирамису",
@@ -913,6 +940,20 @@ window.PRODUCTS_DATA = {
         "note": "Ждём полное описание мамы."
       },
       {
+        "title": "Маэстро",
+        "slug": "maestro",
+        "description": "Бисквит на сметане.",
+        "weights": [
+          {
+            "label": "1 кг",
+            "price": "1 935 ₽"
+          }
+        ],
+        "hasWhole": true,
+        "hasCut": false,
+        "note": "Ждём полное описание от мамы."
+      },
+      {
         "title": "Чародейка",
         "slug": "charodeyka",
         "description": "Слои белого бисквита на сметане прослоены сливочным кремом. Оформлен кокосовой стружкой и гелем.",
@@ -964,23 +1005,6 @@ window.PRODUCTS_DATA = {
         "hasCut": true
       },
       {
-        "title": "Три желания",
-        "slug": "tri-zhelaniya",
-        "description": "Три разных бисквита на основе сгущённого молока с добавлением какао, грецкого ореха и мака в сочетании со сливочно-йогуртовым кремом.",
-        "weights": [
-          {
-            "label": "0,55 кг",
-            "price": "760 ₽"
-          },
-          {
-            "label": "1 кг",
-            "price": "1 315 ₽"
-          }
-        ],
-        "hasWhole": true,
-        "hasCut": true
-      },
-      {
         "title": "Молочная девочка",
         "slug": "molochnaya-devochka",
         "description": "Слои белого бисквита на основе сгущённого молока прослоены взбитыми сливками с добавлением сливочно-сырного крема.",
@@ -998,13 +1022,17 @@ window.PRODUCTS_DATA = {
         "hasCut": true
       },
       {
-        "title": "Эскимо",
-        "slug": "eskimo",
-        "description": "Слои масляного бисквита с ванильным суфле в сочетании со взбитыми сливками. Оформлен шоколадной глазурью.",
+        "title": "Три желания",
+        "slug": "tri-zhelaniya",
+        "description": "Три разных бисквита на основе сгущённого молока с добавлением какао, грецкого ореха и мака в сочетании со сливочно-йогуртовым кремом.",
         "weights": [
           {
-            "label": "0,8 кг",
-            "price": "1 240 ₽"
+            "label": "0,55 кг",
+            "price": "760 ₽"
+          },
+          {
+            "label": "1 кг",
+            "price": "1 315 ₽"
           }
         ],
         "hasWhole": true,
@@ -1037,6 +1065,19 @@ window.PRODUCTS_DATA = {
         "hasCut": false
       },
       {
+        "title": "Эскимо",
+        "slug": "eskimo",
+        "description": "Слои масляного бисквита с ванильным суфле в сочетании со взбитыми сливками. Оформлен шоколадной глазурью.",
+        "weights": [
+          {
+            "label": "0,8 кг",
+            "price": "1 240 ₽"
+          }
+        ],
+        "hasWhole": true,
+        "hasCut": true
+      },
+      {
         "title": "Изобилие",
         "slug": "izobilie",
         "description": "Масляный бисквит со сгущённым молоком с добавлением грецкого ореха прослоен сливочным кремом с кусочками чернослива.",
@@ -1048,6 +1089,19 @@ window.PRODUCTS_DATA = {
           {
             "label": "1 кг",
             "price": "1 680 ₽"
+          }
+        ],
+        "hasWhole": true,
+        "hasCut": true
+      },
+      {
+        "title": "Цветы",
+        "slug": "tsvety",
+        "description": "Классический белый бисквит в сочетании с яблочным повидлом и взбитыми сливками.",
+        "weights": [
+          {
+            "label": "0,8 кг",
+            "price": "1 085 ₽"
           }
         ],
         "hasWhole": true,
@@ -1067,45 +1121,6 @@ window.PRODUCTS_DATA = {
         "hasCut": true
       },
       {
-        "title": "Росинка",
-        "slug": "rosinka",
-        "description": "Слои белого бисквита на сметане и сгущённом молоке с добавлением грецкого ореха прослоены сливочно-йогуртовым кремом.",
-        "weights": [
-          {
-            "label": "0,45 кг",
-            "price": "570 ₽"
-          }
-        ],
-        "hasWhole": true,
-        "hasCut": false
-      },
-      {
-        "title": "Шанхай",
-        "slug": "shanhay",
-        "description": "Слои шоколадного бисквита на сметане и сгущённом молоке в сочетании со взбитыми сливками с апельсиновым джемом.",
-        "weights": [
-          {
-            "label": "0,8 кг",
-            "price": "1 075 ₽"
-          }
-        ],
-        "hasWhole": true,
-        "hasCut": false
-      },
-      {
-        "title": "Маэстро",
-        "slug": "maestro",
-        "description": "Бисквит на сметане.",
-        "weights": [
-          {
-            "label": "1 кг",
-            "price": "1 935 ₽"
-          }
-        ],
-        "hasWhole": true,
-        "hasCut": false
-      },
-      {
         "title": "Трюфельный",
         "slug": "tryufelnyy",
         "description": "Тонкий шоколадный бисквит на сгущённом молоке в сочетании со сливочно-шоколадным муссом.",
@@ -1113,19 +1128,6 @@ window.PRODUCTS_DATA = {
           {
             "label": "0,8 кг",
             "price": "1 040 ₽"
-          }
-        ],
-        "hasWhole": true,
-        "hasCut": true
-      },
-      {
-        "title": "Цветы",
-        "slug": "tsvety",
-        "description": "Классический белый бисквит в сочетании с яблочным повидлом и взбитыми сливками.",
-        "weights": [
-          {
-            "label": "0,8 кг",
-            "price": "1 085 ₽"
           }
         ],
         "hasWhole": true,
@@ -1214,10 +1216,6 @@ window.PRODUCTS_DATA = {
         "hasCut": false,
         "photos": [
           {
-            "src": "./assets/webp/cakes/korzinochka-kokos.webp",
-            "label": "Кокос"
-          },
-          {
             "src": "./assets/webp/cakes/korzinochka-klubnika.webp",
             "label": "Клубника"
           },
@@ -1230,6 +1228,19 @@ window.PRODUCTS_DATA = {
             "label": "Малина"
           }
         ]
+      },
+      {
+        "title": "Корзиночка с черничным повидлом",
+        "slug": "korzinochka-chernika",
+        "description": "Корзиночка из песочного теста, наполнена черничным повидлом, украшена белковым кремом и лепестками арахиса.",
+        "weights": [
+          {
+            "label": "160 гр",
+            "price": "265 ₽"
+          }
+        ],
+        "hasWhole": true,
+        "hasCut": false
       },
       {
         "title": "Эклеры",
@@ -1400,6 +1411,19 @@ window.PRODUCTS_DATA = {
           }
         ],
         "hasWhole": false,
+        "hasCut": true
+      },
+      {
+        "title": "Кедровый грильяж",
+        "slug": "kedrovyy-grilyazh",
+        "description": "Ядро кедрового ореха с мёдом в шоколадной глазури.",
+        "weights": [
+          {
+            "label": "190 г",
+            "price": "950 ₽"
+          }
+        ],
+        "hasWhole": true,
         "hasCut": true
       }
     ],
